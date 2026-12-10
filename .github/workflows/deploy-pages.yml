@@ -32,8 +32,8 @@ jobs:
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
-            any::dplyr
-            any::tidyr
+            any::data.table
+            any::jsonlite
             any::readr
             any::knitr
             any::rmarkdown
@@ -41,8 +41,8 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Generate data
-        run: Rscript R/generate_data.R
+      - name: Download and aggregate ADEM open data
+        run: Rscript R/fetch_data.R
 
       - name: Render dashboard
         run: quarto render dashboard.qmd
