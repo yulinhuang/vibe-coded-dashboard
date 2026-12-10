@@ -1,10 +1,12 @@
 # Download the ADEM "Skills required in job vacancies" open data and aggregate it
 # into small tables for the dashboard.
 # Source: https://data.public.lu/fr/datasets/skills-required-in-adem-job-vacancies/
-# Run from the project root:  Rscript R/fetch_data.R
+# Run from the project root:  Rscript R/fetch_data.R [--force]
 #
-# The raw files (~670 MB in total) are cached in data/raw/ and only downloaded
-# again when missing. Delete data/raw/ to force a fresh download.
+# data/source_versions.json records which upload of each source file the
+# aggregates were built from. If the portal still serves the same uploads and
+# all aggregates exist, the script stops without downloading anything
+# (pass --force to rebuild anyway). The raw files (~670 MB) are cached in data/raw/.
 
 suppressPackageStartupMessages({
   library(data.table)
@@ -17,20 +19,36 @@ out_dir <- "data"
 dir.create(raw_dir, recursive = TRUE, showWarnings = FALSE)
 options(timeout = 3600)
 
-# 1. Download --------------------------------------------------------------------
+tables     <- c("sectors", "monthly", "canton", "occupation", "n_skills", "skills")
+stamp_file <- file.path(out_dir, "source_versions.json")
+force      <- "--force" %in% commandArgs(trailingOnly = TRUE)
+
+# 1. Check for new uploads, then download ----------------------------------------
 meta <- fromJSON(api_url)
 res  <- as.data.table(meta$resources)[tolower(format) == "csv"]
 message("Dataset: ", meta$title, " (", nrow(res), " CSV files)")
 
+stamp <- res[order(url), .(url, last_modified, filesize)]
+if (!force && file.exists(stamp_file) &&
+    all(file.exists(file.path(out_dir, paste0(tables, ".csv")))) &&
+    identical(toJSON(stamp), toJSON(as.data.table(fromJSON(stamp_file))))) {
+  message("Source unchanged since the last build: nothing to do (use --force to rebuild)")
+  quit(save = "no")
+}
+
 files <- character()
 for (i in seq_len(nrow(res))) {
-  dest <- file.path(raw_dir, basename(res$url[i]))
+  # The upload folder (e.g. 20261120-100202) changes with each upload while the
+  # file name stays the same, so keep it in the cache name.
+  dest <- file.path(raw_dir, paste0(basename(dirname(res$url[i])), "_", basename(res$url[i])))
   if (!file.exists(dest) || file.size(dest) != res$filesize[i]) {
     message("Downloading ", basename(dest), " (", round(res$filesize[i] / 1e6), " MB)")
     download.file(res$url[i], dest, mode = "wb", quiet = TRUE)
   }
   files <- c(files, dest)
 }
+# Drop cached files from older uploads
+unlink(setdiff(list.files(raw_dir, full.names = TRUE), files))
 
 # 2. Read ------------------------------------------------------------------------
 cols <- c("vacancy_id", "skill", "positions", "month", "year", "canton",
@@ -99,6 +117,6 @@ fwrite(occupation, file.path(out_dir, "occupation.csv"))
 fwrite(n_skills,   file.path(out_dir, "n_skills.csv"))
 fwrite(skills,     file.path(out_dir, "skills.csv"))
 
-message("Wrote aggregates to ", out_dir, "/: ",
-        paste(c("sectors", "monthly", "canton", "occupation", "n_skills", "skills"),
-              collapse = ", "))
+write_json(stamp, stamp_file, pretty = TRUE)
+
+message("Wrote aggregates to ", out_dir, "/: ", paste(tables, collapse = ", "))

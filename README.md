@@ -5,20 +5,22 @@ Data: [Skills required in ADEM job vacancies](https://data.public.lu/fr/datasets
 for vacancies published from 2015 to now; skills are detected in the ad text and mapped to ESCO.
 
 ```
-R/fetch_data.R   # downloads the CSVs (~670 MB, cached in data/raw/) -> small aggregates in data/*.csv
-dashboard.qmd    # Quarto dashboard: R loads the aggregates, ojs_define() hands them to OJS
-data/            # downloaded + aggregated data (not committed)
+R/fetch_data.R             # downloads the CSVs (~670 MB, cached in data/raw/) -> small aggregates
+dashboard.qmd              # Quarto dashboard: R loads the aggregates, ojs_define() hands them to OJS
+data/*.csv                 # aggregates (~1.3 MB), committed
+data/source_versions.json  # which upload of each source file the aggregates come from
+data/raw/                  # downloaded files (not committed)
 ```
 
 ## Run
 
 ```bash
-Rscript R/fetch_data.R           # (optional: dashboard.qmd runs it if the CSVs are missing)
+Rscript R/fetch_data.R           # optional: refresh the data (no-op if the source is unchanged; --force to rebuild)
 quarto preview dashboard.qmd     # live preview
 quarto render  dashboard.qmd     # -> dashboard.html
 ```
 
-The first run downloads ~670 MB and takes under a minute to aggregate. Delete `data/raw/` to re-download.
+A refresh downloads ~670 MB and takes under a minute to aggregate.
 Open `dashboard.html` through a web server (e.g. `quarto preview`): OJS will not run from `file://`.
 
 ## What's inside
@@ -49,5 +51,14 @@ skills and 40 most frequent occupations are kept.
 `.github/workflows/deploy-pages.yml` renders the dashboard and publishes it to GitHub Pages
 on every push to `main` (pushes to other branches do nothing). It can also be started by hand
 from the Actions tab, but only on `main`.
+
+CI never downloads the source data: it renders from the committed aggregates.
+
+## Refresh the data (manual)
+
+```bash
+Rscript R/fetch_data.R                      # rebuilds only if data.public.lu has new uploads
+git add data/ && git commit -m "Refresh ADEM data" && git push   # the push to main redeploys
+```
 
 One-time setup: in the repo, **Settings → Pages → Build and deployment → Source: GitHub Actions**.

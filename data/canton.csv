@@ -1,0 +1,2442 @@
+year,canton,nace_code,vacancies,positions
+2025,Luxembourg,O,393,521
+2026,Luxembourg,O,278,327
+2026,Redange,O,19,21
+2026,Capellen,O,33,44
+2026,Diekirch,O,25,35
+2026,Grevenmacher,O,30,34
+2026,Remich,O,32,37
+2026,Esch-sur-Alzette,O,175,231
+2026,Mersch,O,23,26
+2025,Diekirch,O,61,65
+2025,Redange,O,19,19
+2025,Remich,O,15,15
+2025,Mersch,O,27,31
+2025,Unknown,O,1,1
+2025,Grevenmacher,O,43,45
+2026,Luxembourg,P,190,246
+2025,Luxembourg,P,266,322
+2025,Esch-sur-Alzette,O,270,374
+2026,Luxembourg,R,115,128
+2025,Capellen,R,5,6
+2025,Luxembourg,R,168,195
+2025,Diekirch,P,24,37
+2025,Esch-sur-Alzette,P,284,316
+2026,Diekirch,P,20,34
+2025,Echternach,O,7,8
+2025,Capellen,O,50,59
+2026,Esch-sur-Alzette,P,162,196
+2025,Mersch,L,8,9
+2026,Capellen,P,13,16
+2025,Capellen,P,13,22
+2026,Echternach,P,6,7
+2025,Echternach,P,8,11
+2025,Grevenmacher,P,17,30
+2026,Grevenmacher,P,13,22
+2025,Esch-sur-Alzette,Q,977,1290
+2026,Clervaux,P,2,6
+2025,Clervaux,P,5,8
+2026,Remich,P,7,7
+2025,Remich,P,8,12
+2025,Clervaux,O,13,14
+2026,Clervaux,O,4,6
+2025,Vianden,O,6,8
+2026,Vianden,O,5,16
+2025,Wiltz,O,21,22
+2026,Wiltz,O,17,18
+2026,Luxembourg,L,164,173
+2025,Luxembourg,L,213,232
+2025,Luxembourg,Q,1557,2184
+2026,Esch-sur-Alzette,Q,931,1213
+2026,Luxembourg,U,36,41
+2025,Luxembourg,U,30,31
+2025,Unknown,X,16,22
+2025,Echternach,Q,60,92
+2025,Luxembourg,S + T,392,456
+2026,Luxembourg,S + T,283,310
+2025,Luxembourg,K,2669,2824
+2026,Luxembourg,K,2033,2121
+2026,Diekirch,K,6,6
+2025,Diekirch,S + T,23,26
+2025,Luxembourg,A + B + C,322,401
+2025,Esch-sur-Alzette,A + B + C,407,474
+2025,Mersch,A + B + C,140,331
+2026,Luxembourg,A + B + C,157,193
+2026,Esch-sur-Alzette,A + B + C,241,297
+2026,Mersch,A + B + C,101,146
+2025,Remich,Q,101,122
+2025,Esch-sur-Alzette,R,44,48
+2026,Esch-sur-Alzette,M,458,480
+2026,Luxembourg,X,508,597
+2025,Luxembourg,X,624,670
+2026,Esch-sur-Alzette,H,149,203
+2025,Remich,A + B + C,19,25
+2026,Remich,A + B + C,23,30
+2025,Luxembourg,F,653,831
+2026,Luxembourg,F,437,597
+2025,Luxembourg,M,3139,3570
+2026,Luxembourg,M,2212,2610
+2026,Luxembourg,G,754,1048
+2026,Grevenmacher,Q,159,208
+2026,Luxembourg,Q,1227,1642
+2026,Diekirch,Q,258,297
+2026,Capellen,Q,189,221
+2026,Mersch,Q,162,174
+2026,Echternach,Q,57,86
+2026,Clervaux,Q,110,275
+2026,Wiltz,Q,111,146
+2026,Remich,Q,90,121
+2026,Vianden,Q,29,31
+2025,Unknown,Q,21,21
+2025,Mersch,Q,193,211
+2025,Capellen,Q,182,213
+2025,Grevenmacher,Q,195,252
+2025,Diekirch,Q,344,406
+2025,Vianden,Q,21,22
+2025,Wiltz,Q,127,174
+2025,Clervaux,Q,148,337
+2025,Luxembourg,G,951,1136
+2025,Esch-sur-Alzette,S + T,120,132
+2025,Redange,A + B + C,22,24
+2026,Redange,A + B + C,17,18
+2025,Luxembourg,D + E,63,69
+2025,Mersch,D + E,17,17
+2026,Esch-sur-Alzette,D + E,77,84
+2026,Luxembourg,D + E,45,45
+2026,Mersch,D + E,17,22
+2026,Esch-sur-Alzette,G,396,615
+2025,Esch-sur-Alzette,G,479,615
+2025,Echternach,I,92,113
+2025,Wiltz,S + T,6,7
+2026,Capellen,X,69,76
+2025,Esch-sur-Alzette,X,305,347
+2025,Luxembourg,J,970,1061
+2026,Luxembourg,J,612,654
+2026,Esch-sur-Alzette,R,42,50
+2026,Luxembourg,N,1225,1770
+2025,Luxembourg,N,1639,3033
+2026,Wiltz,K,1,1
+2026,Unknown,K,1,1
+2026,Diekirch,G,85,139
+2025,Grevenmacher,N,59,67
+2025,Clervaux,X,36,47
+2025,Diekirch,X,69,77
+2025,Redange,X,29,35
+2026,Redange,X,20,20
+2025,Mersch,S + T,27,53
+2026,Echternach,X,46,62
+2026,Luxembourg,H,515,1228
+2025,Luxembourg,H,816,1547
+2025,Grevenmacher,S + T,6,6
+2026,Grevenmacher,S + T,6,7
+2025,Remich,X,71,114
+2025,Mersch,I,95,101
+2025,Vianden,I,20,21
+2025,Wiltz,I,41,49
+2026,Echternach,I,78,83
+2026,Remich,I,41,43
+2026,Luxembourg,I,809,958
+2026,Wiltz,I,23,27
+2025,Remich,I,51,57
+2025,Luxembourg,I,1270,1699
+2025,Unknown,I,14,14
+2025,Esch-sur-Alzette,I,417,512
+2026,Unknown,I,18,20
+2026,Vianden,X,12,12
+2026,Esch-sur-Alzette,X,252,357
+2026,Redange,Q,55,61
+2025,Redange,Q,65,67
+2025,Grevenmacher,X,61,81
+2026,Mersch,M,65,78
+2025,Mersch,M,96,126
+2025,Esch-sur-Alzette,M,697,743
+2025,Esch-sur-Alzette,F,604,809
+2026,Esch-sur-Alzette,F,459,640
+2025,Grevenmacher,G,79,90
+2025,Mersch,X,72,77
+2025,Vianden,D + E,8,8
+2026,Vianden,D + E,10,10
+2026,Capellen,F,154,186
+2025,Capellen,F,217,286
+2026,Diekirch,X,77,91
+2026,Mersch,G,59,85
+2025,Capellen,X,74,80
+2026,Wiltz,X,25,27
+2026,Unknown,Q,16,18
+2025,Wiltz,X,36,40
+2026,Remich,X,47,55
+2025,Diekirch,I,101,115
+2026,Mersch,X,24,27
+2025,Echternach,X,55,66
+2025,Vianden,X,11,12
+2025,Diekirch,G,87,109
+2025,Mersch,G,116,138
+2026,Unknown,X,16,26
+2025,Grevenmacher,M,60,65
+2025,Mersch,J,8,8
+2026,Esch-sur-Alzette,I,304,353
+2026,Esch-sur-Alzette,S + T,91,102
+2026,Diekirch,M,41,42
+2025,Grevenmacher,H,19,25
+2026,Grevenmacher,H,15,20
+2026,Diekirch,I,71,82
+2026,Grevenmacher,M,49,51
+2026,Clervaux,X,16,16
+2026,Capellen,H,36,76
+2026,Redange,H,9,11
+2025,Capellen,H,55,204
+2025,Clervaux,H,19,66
+2025,Clervaux,A + B + C,49,72
+2026,Clervaux,A + B + C,33,33
+2025,Mersch,F,108,158
+2026,Grevenmacher,X,51,60
+2025,Esch-sur-Alzette,N,565,802
+2026,Capellen,G,121,130
+2025,Clervaux,G,94,100
+2025,Remich,R,11,16
+2026,Remich,R,4,5
+2026,Remich,G,61,65
+2025,Esch-sur-Alzette,H,195,255
+2025,Wiltz,G,42,48
+2026,Wiltz,G,31,34
+2025,Clervaux,S + T,7,7
+2025,Wiltz,R,1,1
+2025,Diekirch,D + E,12,14
+2025,Wiltz,P,8,9
+2026,Wiltz,P,7,7
+2026,Grevenmacher,F,54,60
+2025,Grevenmacher,F,113,133
+2025,Diekirch,F,59,74
+2026,Mersch,F,77,103
+2026,Mersch,H,8,9
+2026,Esch-sur-Alzette,N,365,674
+2026,Clervaux,G,73,77
+2026,Grevenmacher,R,3,3
+2025,Grevenmacher,R,4,4
+2025,Capellen,G,175,205
+2025,Clervaux,M,25,26
+2026,Diekirch,H,20,23
+2025,Diekirch,H,20,22
+2026,Remich,H,30,35
+2025,Remich,H,60,80
+2025,Echternach,H,3,3
+2025,Redange,H,17,31
+2026,Clervaux,F,56,63
+2025,Clervaux,F,81,128
+2026,Capellen,A + B + C,26,31
+2025,Capellen,A + B + C,47,51
+2026,Vianden,R,3,3
+2026,Diekirch,S + T,18,18
+2025,Grevenmacher,I,90,99
+2026,Diekirch,F,66,113
+2026,Mersch,S + T,21,47
+2025,Echternach,F,22,27
+2026,Echternach,F,19,25
+2025,Diekirch,L,6,7
+2026,Grevenmacher,G,67,85
+2026,Vianden,I,6,6
+2025,Clervaux,I,27,43
+2026,Clervaux,I,20,20
+2026,Diekirch,N,32,33
+2025,Diekirch,N,35,52
+2025,Clervaux,N,66,68
+2026,Redange,G,35,53
+2025,Diekirch,R,3,5
+2025,Echternach,A + B + C,39,42
+2026,Echternach,A + B + C,43,78
+2025,Remich,F,43,53
+2026,Grevenmacher,I,72,80
+2025,Remich,G,73,77
+2025,Capellen,I,285,329
+2026,Capellen,I,175,197
+2025,Esch-sur-Alzette,K,323,335
+2025,Diekirch,K,11,11
+2026,Esch-sur-Alzette,K,202,208
+2025,Capellen,S + T,26,31
+2025,Redange,G,48,48
+2025,Grevenmacher,J,129,133
+2026,Grevenmacher,J,119,120
+2026,Mersch,I,60,62
+2026,Capellen,N,62,67
+2026,Redange,N,15,19
+2026,Mersch,N,27,44
+2026,Clervaux,N,76,92
+2026,Esch-sur-Alzette,J,245,280
+2025,Clervaux,R,12,13
+2025,Esch-sur-Alzette,L,63,69
+2026,Unknown,F,16,19
+2025,Grevenmacher,A + B + C,133,153
+2025,Wiltz,A + B + C,56,61
+2026,Esch-sur-Alzette,L,37,37
+2025,Unknown,S + T,2,2
+2025,Esch-sur-Alzette,D + E,56,63
+2026,Grevenmacher,N,20,27
+2025,Wiltz,N,34,34
+2025,Remich,N,48,50
+2025,Redange,N,12,12
+2026,Grevenmacher,K,27,30
+2025,Grevenmacher,K,46,47
+2026,Wiltz,A + B + C,28,33
+2025,Capellen,N,116,133
+2026,Echternach,G,11,12
+2025,Echternach,G,24,28
+2025,Redange,F,34,41
+2026,Echternach,R,5,5
+2025,Capellen,M,148,155
+2026,Clervaux,R,8,9
+2026,Clervaux,H,10,11
+2025,Capellen,K,42,42
+2026,Capellen,K,32,32
+2026,Clervaux,J,10,10
+2025,Echternach,N,12,12
+2025,Mersch,N,38,44
+2025,Unknown,A + B + C,9,10
+2026,Remich,D + E,3,8
+2025,Remich,D + E,1,1
+2026,Unknown,A + B + C,2,2
+2026,Capellen,M,123,130
+2026,Clervaux,D + E,1,1
+2025,Diekirch,A + B + C,53,126
+2025,Diekirch,M,23,23
+2026,Grevenmacher,A + B + C,110,155
+2025,Esch-sur-Alzette,J,259,283
+2026,Capellen,J,155,168
+2025,Capellen,J,183,197
+2025,Unknown,N,9,15
+2025,Vianden,N,11,26
+2026,Remich,N,16,20
+2025,Mersch,H,8,39
+2026,Wiltz,N,38,46
+2025,Remich,M,29,32
+2025,Diekirch,J,9,9
+2026,Remich,J,7,7
+2025,Remich,J,10,11
+2026,Diekirch,J,11,12
+2026,Unknown,H,3,3
+2026,Unknown,G,7,8
+2026,Redange,F,18,20
+2026,Wiltz,F,19,26
+2026,Mersch,P,11,17
+2026,Unknown,P,3,6
+2025,Mersch,P,18,25
+2026,Unknown,M,13,15
+2025,Wiltz,H,12,17
+2026,Wiltz,H,5,6
+2026,Vianden,H,1,2
+2026,Diekirch,A + B + C,37,117
+2025,Vianden,H,3,3
+2026,Diekirch,D + E,11,11
+2026,Clervaux,M,18,19
+2026,Unknown,N,8,8
+2025,Remich,L,4,4
+2026,Remich,L,7,8
+2025,Wiltz,F,27,32
+2026,Grevenmacher,D + E,7,7
+2026,Capellen,R,3,3
+2026,Redange,L,1,1
+2025,Redange,L,4,5
+2026,Capellen,S + T,19,20
+2025,Vianden,G,5,13
+2025,Redange,M,21,25
+2026,Redange,M,11,11
+2025,Unknown,G,12,12
+2025,Unknown,F,11,22
+2026,Clervaux,K,4,4
+2025,Clervaux,K,10,10
+2026,Echternach,M,5,5
+2025,Echternach,M,8,8
+2026,Mersch,J,4,4
+2025,Capellen,L,33,38
+2025,Mersch,R,7,7
+2026,Mersch,R,2,2
+2025,Redange,D + E,1,1
+2025,Redange,R,6,7
+2026,Remich,F,28,54
+2025,Redange,J,9,9
+2025,Echternach,L,5,5
+2026,Capellen,L,21,24
+2026,Echternach,N,12,12
+2025,Unknown,M,5,5
+2026,Redange,S + T,8,8
+2025,Redange,S + T,6,6
+2026,Wiltz,M,7,10
+2025,Wiltz,M,10,10
+2025,Vianden,S + T,1,1
+2026,Vianden,G,1,1
+2025,Clervaux,L,2,2
+2025,Redange,P,5,7
+2026,Redange,P,2,5
+2025,Echternach,S + T,11,11
+2026,Echternach,S + T,6,6
+2026,Remich,S + T,4,5
+2025,Remich,S + T,22,26
+2025,Clervaux,J,10,10
+2026,Vianden,F,9,9
+2025,Vianden,F,7,10
+2026,Remich,M,11,11
+2025,Vianden,R,1,1
+2026,Wiltz,S + T,1,1
+2026,Mersch,L,4,4
+2025,Grevenmacher,D + E,9,10
+2026,Unknown,J,2,2
+2026,Redange,I,21,30
+2025,Redange,I,27,29
+2026,Wiltz,J,2,2
+2025,Remich,K,3,3
+2026,Mersch,K,1,1
+2026,Diekirch,L,3,3
+2026,Redange,J,4,4
+2026,Vianden,N,8,8
+2025,Grevenmacher,L,1,1
+2026,Grevenmacher,L,3,4
+2026,Unknown,R,1,1
+2025,Wiltz,L,1,2
+2025,Wiltz,K,1,1
+2025,Echternach,D + E,1,1
+2025,Redange,K,2,2
+2026,Remich,K,1,1
+2026,Redange,R,4,4
+2025,Mersch,K,2,2
+2025,Vianden,M,1,1
+2025,Echternach,J,1,1
+2025,Vianden,A + B + C,1,1
+2026,Vianden,A + B + C,1,1
+2025,Capellen,D + E,1,1
+2026,Capellen,D + E,1,1
+2026,Clervaux,S + T,2,2
+2025,Unknown,J,2,2
+2025,Wiltz,J,2,3
+2025,Unknown,H,1,1
+2023,Esch-sur-Alzette,I,559,595
+2023,Luxembourg,X,568,688
+2023,Luxembourg,K,3272,3497
+2023,Luxembourg,N,2329,3403
+2023,Luxembourg,J,1167,1488
+2023,Luxembourg,M,2919,5275
+2023,Luxembourg,I,1555,1970
+2023,Luxembourg,Q,1288,1986
+2023,Grevenmacher,I,107,135
+2023,Mersch,I,127,144
+2023,Grevenmacher,N,112,123
+2023,Luxembourg,R,159,176
+2023,Esch-sur-Alzette,X,302,345
+2023,Esch-sur-Alzette,F,520,747
+2023,Luxembourg,F,597,835
+2023,Esch-sur-Alzette,S + T,143,175
+2023,Luxembourg,G,894,1141
+2023,Esch-sur-Alzette,J,275,375
+2023,Remich,Q,102,117
+2023,Capellen,M,201,219
+2023,Capellen,I,177,200
+2023,Capellen,X,75,95
+2023,Mersch,M,94,143
+2023,Esch-sur-Alzette,G,539,588
+2023,Clervaux,S + T,6,7
+2023,Esch-sur-Alzette,Q,776,1037
+2023,Echternach,I,105,127
+2023,Esch-sur-Alzette,D + E,54,55
+2023,Clervaux,Q,52,73
+2023,Diekirch,Q,252,503
+2023,Esch-sur-Alzette,M,519,814
+2023,Esch-sur-Alzette,A + B + C,342,435
+2023,Remich,P,8,14
+2023,Diekirch,N,37,59
+2023,Luxembourg,P,292,400
+2023,Esch-sur-Alzette,N,697,899
+2023,Luxembourg,D + E,88,91
+2023,Mersch,F,103,161
+2023,Luxembourg,S + T,389,431
+2023,Esch-sur-Alzette,P,206,229
+2023,Grevenmacher,Q,119,145
+2023,Luxembourg,H,821,1188
+2023,Grevenmacher,G,107,118
+2023,Remich,H,57,130
+2023,Mersch,A + B + C,134,146
+2023,Capellen,O,18,22
+2023,Capellen,N,97,130
+2023,Luxembourg,O,407,643
+2023,Esch-sur-Alzette,K,278,282
+2023,Redange,G,74,79
+2023,Mersch,X,36,40
+2023,Wiltz,F,23,33
+2023,Diekirch,I,95,116
+2023,Redange,N,13,19
+2023,Grevenmacher,J,88,91
+2023,Clervaux,I,69,104
+2023,Redange,I,38,47
+2023,Grevenmacher,X,53,71
+2023,Diekirch,G,102,120
+2023,Remich,I,92,102
+2023,Grevenmacher,S + T,9,9
+2023,Grevenmacher,F,87,141
+2023,Capellen,K,72,75
+2023,Esch-sur-Alzette,H,149,196
+2023,Luxembourg,U,226,248
+2023,Echternach,X,48,53
+2023,Luxembourg,A + B + C,365,418
+2023,Redange,A + B + C,18,18
+2023,Diekirch,X,70,79
+2023,Diekirch,H,16,18
+2023,Capellen,Q,194,262
+2023,Remich,A + B + C,27,33
+2023,Wiltz,I,44,49
+2023,Vianden,I,21,24
+2023,Capellen,A + B + C,68,83
+2023,Luxembourg,L,187,216
+2023,Clervaux,N,62,105
+2023,Esch-sur-Alzette,L,72,97
+2023,Remich,N,68,91
+2023,Capellen,J,197,235
+2023,Capellen,G,146,167
+2023,Mersch,J,9,11
+2023,Diekirch,O,28,42
+2023,Echternach,A + B + C,96,117
+2023,Clervaux,M,52,52
+2023,Grevenmacher,A + B + C,87,111
+2023,Unknown,I,28,32
+2023,Mersch,G,125,141
+2023,Mersch,O,25,27
+2023,Diekirch,L,13,22
+2023,Capellen,S + T,20,27
+2023,Esch-sur-Alzette,O,166,215
+2023,Echternach,N,19,39
+2023,Clervaux,G,90,107
+2023,Unknown,Q,57,59
+2023,Grevenmacher,K,53,55
+2023,Grevenmacher,M,58,69
+2023,Remich,M,12,14
+2023,Capellen,F,182,228
+2023,Echternach,O,8,10
+2023,Diekirch,M,19,20
+2023,Mersch,Q,164,183
+2023,Diekirch,P,25,39
+2023,Capellen,P,14,23
+2023,Wiltz,O,25,26
+2023,Wiltz,X,38,48
+2023,Mersch,N,53,74
+2023,Redange,Q,53,56
+2023,Vianden,Q,42,53
+2023,Redange,X,25,25
+2023,Redange,D + E,4,4
+2023,Redange,H,6,11
+2023,Remich,X,65,86
+2023,Echternach,P,10,13
+2023,Unknown,F,19,23
+2023,Redange,R,8,11
+2023,Mersch,S + T,25,32
+2023,Esch-sur-Alzette,R,35,44
+2023,Capellen,H,40,87
+2023,Redange,M,12,13
+2023,Unknown,H,3,3
+2023,Wiltz,M,11,11
+2023,Echternach,G,57,71
+2023,Wiltz,Q,102,154
+2023,Mersch,H,4,13
+2023,Remich,F,58,81
+2023,Diekirch,J,11,11
+2023,Echternach,F,30,38
+2023,Mersch,D + E,18,20
+2023,Echternach,Q,60,123
+2023,Clervaux,J,8,8
+2023,Wiltz,H,3,4
+2023,Diekirch,K,2,2
+2023,Redange,F,32,61
+2023,Clervaux,R,19,25
+2023,Wiltz,N,83,135
+2023,Clervaux,A + B + C,47,65
+2023,Diekirch,S + T,21,25
+2023,Redange,S + T,8,12
+2023,Mersch,P,16,18
+2023,Grevenmacher,H,24,34
+2023,Capellen,L,9,13
+2023,Echternach,H,4,5
+2023,Unknown,N,8,12
+2023,Wiltz,P,9,12
+2023,Wiltz,A + B + C,19,19
+2023,Diekirch,F,75,123
+2023,Vianden,O,12,17
+2023,Remich,O,13,19
+2023,Unknown,J,7,9
+2023,Clervaux,H,6,10
+2023,Clervaux,P,6,7
+2023,Diekirch,A + B + C,52,66
+2023,Remich,G,80,101
+2023,Clervaux,F,48,61
+2023,Remich,R,8,8
+2023,Clervaux,X,19,21
+2023,Redange,O,8,9
+2023,Unknown,K,25,25
+2023,Mersch,L,2,2
+2023,Clervaux,L,3,3
+2023,Grevenmacher,D + E,13,14
+2023,Wiltz,G,43,58
+2023,Grevenmacher,P,30,48
+2023,Clervaux,D + E,2,2
+2023,Remich,J,10,16
+2023,Mersch,R,5,5
+2023,Vianden,N,6,8
+2023,Echternach,M,13,13
+2023,Grevenmacher,R,1,1
+2023,Unknown,G,15,35
+2023,Vianden,F,11,14
+2023,Unknown,M,17,17
+2023,Unknown,X,8,8
+2023,Echternach,S + T,6,6
+2023,Redange,L,5,5
+2023,Redange,P,7,9
+2023,Echternach,D + E,1,1
+2023,Clervaux,K,2,2
+2023,Wiltz,K,5,5
+2023,Wiltz,R,3,3
+2023,Grevenmacher,L,9,10
+2023,Vianden,G,5,5
+2023,Vianden,X,3,4
+2023,Diekirch,D + E,2,2
+2023,Clervaux,O,9,12
+2023,Remich,S + T,5,6
+2023,Vianden,A + B + C,3,3
+2023,Echternach,L,1,1
+2023,Capellen,R,9,20
+2023,Unknown,R,1,1
+2023,Unknown,L,2,2
+2023,Capellen,D + E,1,1
+2023,Remich,K,3,3
+2023,Echternach,R,1,8
+2023,Remich,D + E,2,10
+2023,Grevenmacher,O,10,11
+2023,Diekirch,R,1,1
+2023,Wiltz,L,2,3
+2023,Echternach,J,3,3
+2023,Vianden,R,3,3
+2023,Mersch,K,2,2
+2023,Unknown,O,2,2
+2023,Wiltz,S + T,3,4
+2023,Echternach,K,1,1
+2023,Remich,L,1,1
+2023,Vianden,H,1,2
+2023,Vianden,S + T,1,1
+2024,Luxembourg,K,2934,3166
+2024,Luxembourg,M,3543,4546
+2024,Luxembourg,G,901,1104
+2024,Clervaux,I,41,65
+2024,Esch-sur-Alzette,G,474,523
+2024,Luxembourg,I,1602,1850
+2024,Capellen,I,327,342
+2024,Luxembourg,N,1958,2628
+2024,Remich,H,43,47
+2024,Remich,X,72,89
+2024,Esch-sur-Alzette,J,250,299
+2024,Mersch,I,92,96
+2024,Esch-sur-Alzette,I,388,412
+2024,Esch-sur-Alzette,Q,853,1144
+2024,Luxembourg,J,1126,1400
+2024,Esch-sur-Alzette,X,304,341
+2024,Esch-sur-Alzette,K,256,258
+2024,Capellen,L,14,16
+2024,Luxembourg,Q,1405,2093
+2024,Luxembourg,A + B + C,322,342
+2024,Echternach,I,105,136
+2024,Capellen,M,169,179
+2024,Esch-sur-Alzette,D + E,76,86
+2024,Wiltz,G,45,49
+2024,Diekirch,Q,269,326
+2024,Esch-sur-Alzette,M,677,762
+2024,Luxembourg,X,664,758
+2024,Luxembourg,S + T,435,475
+2024,Capellen,J,159,186
+2024,Luxembourg,O,473,691
+2024,Clervaux,F,63,75
+2024,Luxembourg,D + E,81,82
+2024,Echternach,X,47,57
+2024,Grevenmacher,S + T,13,15
+2024,Esch-sur-Alzette,L,60,89
+2024,Esch-sur-Alzette,F,574,819
+2024,Luxembourg,P,264,335
+2024,Luxembourg,H,798,1568
+2024,Diekirch,P,31,46
+2024,Remich,P,5,15
+2024,Redange,I,27,32
+2024,Capellen,Q,174,240
+2024,Clervaux,G,104,110
+2024,Capellen,R,11,12
+2024,Remich,N,39,43
+2024,Esch-sur-Alzette,A + B + C,349,393
+2024,Echternach,S + T,9,9
+2024,Grevenmacher,R,3,3
+2024,Luxembourg,U,73,82
+2024,Diekirch,N,62,75
+2024,Esch-sur-Alzette,P,251,283
+2024,Mersch,P,16,20
+2024,Capellen,X,95,99
+2024,Esch-sur-Alzette,N,582,794
+2024,Mersch,A + B + C,136,174
+2024,Mersch,F,107,157
+2024,Remich,F,51,72
+2024,Unknown,I,30,31
+2024,Esch-sur-Alzette,O,210,265
+2024,Luxembourg,R,142,158
+2024,Luxembourg,F,576,762
+2024,Wiltz,Q,127,209
+2024,Grevenmacher,N,49,66
+2024,Unknown,Q,51,53
+2024,Mersch,Q,195,218
+2024,Clervaux,Q,117,381
+2024,Wiltz,X,27,37
+2024,Esch-sur-Alzette,S + T,95,103
+2024,Mersch,M,94,98
+2024,Remich,Q,96,116
+2024,Luxembourg,L,218,252
+2024,Grevenmacher,G,118,126
+2024,Wiltz,N,54,80
+2024,Wiltz,I,50,61
+2024,Diekirch,O,31,45
+2024,Grevenmacher,I,116,132
+2024,Clervaux,N,53,78
+2024,Capellen,F,176,225
+2024,Vianden,S + T,4,6
+2024,Remich,O,11,12
+2024,Clervaux,S + T,8,8
+2024,Mersch,O,46,51
+2024,Remich,I,65,67
+2024,Redange,A + B + C,20,23
+2024,Esch-sur-Alzette,H,165,218
+2024,Echternach,A + B + C,58,218
+2024,Diekirch,A + B + C,24,38
+2024,Diekirch,X,71,78
+2024,Vianden,I,17,24
+2024,Grevenmacher,Q,163,250
+2024,Wiltz,F,36,47
+2024,Remich,A + B + C,20,25
+2024,Wiltz,A + B + C,41,41
+2024,Capellen,H,74,128
+2024,Vianden,X,8,9
+2024,Redange,Q,55,56
+2024,Clervaux,O,18,21
+2024,Capellen,N,96,111
+2024,Capellen,A + B + C,74,85
+2024,Capellen,G,129,137
+2024,Echternach,K,3,3
+2024,Remich,R,10,12
+2024,Unknown,F,31,49
+2024,Clervaux,A + B + C,41,55
+2024,Grevenmacher,M,47,49
+2024,Mersch,G,95,115
+2024,Vianden,N,20,29
+2024,Diekirch,R,8,8
+2024,Unknown,X,20,28
+2024,Clervaux,K,8,8
+2024,Grevenmacher,K,40,40
+2024,Remich,S + T,23,27
+2024,Redange,N,20,25
+2024,Diekirch,I,98,106
+2024,Diekirch,G,84,93
+2024,Unknown,A + B + C,12,14
+2024,Grevenmacher,X,56,60
+2024,Unknown,M,36,37
+2024,Echternach,G,41,44
+2024,Diekirch,F,76,122
+2024,Mersch,S + T,16,41
+2024,Grevenmacher,H,24,37
+2024,Capellen,S + T,14,17
+2024,Mersch,X,61,69
+2024,Grevenmacher,O,15,15
+2024,Echternach,F,38,47
+2024,Clervaux,H,21,67
+2024,Diekirch,H,27,30
+2024,Esch-sur-Alzette,R,35,35
+2024,Mersch,D + E,7,7
+2024,Clervaux,X,45,49
+2024,Remich,J,10,10
+2024,Vianden,G,13,13
+2024,Redange,S + T,9,9
+2024,Redange,O,7,8
+2024,Grevenmacher,J,104,109
+2024,Capellen,K,59,59
+2024,Diekirch,M,32,33
+2024,Remich,M,17,18
+2024,Redange,G,38,40
+2024,Vianden,Q,14,14
+2024,Remich,G,63,71
+2024,Echternach,P,9,16
+2024,Unknown,S + T,4,5
+2024,Redange,P,8,13
+2024,Wiltz,P,10,14
+2024,Echternach,Q,60,97
+2024,Vianden,F,5,8
+2024,Wiltz,L,1,1
+2024,Echternach,O,6,6
+2024,Unknown,N,16,16
+2024,Mersch,N,39,42
+2024,Grevenmacher,P,19,30
+2024,Diekirch,S + T,11,13
+2024,Unknown,J,14,16
+2024,Vianden,R,1,1
+2024,Diekirch,J,6,6
+2024,Wiltz,O,24,29
+2024,Clervaux,L,5,5
+2024,Clervaux,M,22,24
+2024,Grevenmacher,F,88,112
+2024,Mersch,R,7,7
+2024,Echternach,N,18,27
+2024,Redange,M,15,18
+2024,Redange,X,34,35
+2024,Grevenmacher,A + B + C,106,121
+2024,Diekirch,D + E,12,13
+2024,Redange,F,14,19
+2024,Vianden,A + B + C,6,6
+2024,Unknown,K,3,3
+2024,Grevenmacher,L,8,8
+2024,Remich,D + E,3,7
+2024,Clervaux,P,5,8
+2024,Unknown,G,22,23
+2024,Mersch,J,11,11
+2024,Wiltz,R,2,2
+2024,Mersch,K,1,1
+2024,Clervaux,R,17,24
+2024,Redange,L,4,4
+2024,Unknown,H,7,12
+2024,Wiltz,S + T,5,5
+2024,Grevenmacher,D + E,10,10
+2024,Capellen,P,13,18
+2024,Echternach,M,10,10
+2024,Wiltz,J,6,11
+2024,Capellen,O,35,44
+2024,Remich,L,8,8
+2024,Wiltz,M,10,12
+2024,Redange,H,11,21
+2024,Mersch,H,7,23
+2024,Diekirch,L,9,13
+2024,Clervaux,J,13,14
+2024,Redange,J,7,7
+2024,Clervaux,D + E,4,5
+2024,Remich,K,3,3
+2024,Echternach,L,3,3
+2024,Wiltz,K,1,1
+2024,Echternach,D + E,1,1
+2024,Echternach,R,2,9
+2024,Vianden,D + E,4,4
+2024,Mersch,L,1,1
+2024,Vianden,H,1,7
+2024,Vianden,O,5,7
+2024,Unknown,P,1,1
+2024,Unknown,L,1,1
+2024,Redange,R,1,1
+2024,Capellen,D + E,1,1
+2024,Wiltz,H,1,3
+2021,Grevenmacher,X,49,57
+2021,Wiltz,I,54,62
+2021,Esch-sur-Alzette,F,789,1104
+2021,Luxembourg,J,1497,1788
+2021,Luxembourg,F,648,930
+2021,Echternach,X,60,67
+2021,Luxembourg,X,615,951
+2021,Diekirch,X,64,73
+2021,Esch-sur-Alzette,X,264,294
+2021,Luxembourg,K,3618,3840
+2021,Remich,L,13,13
+2021,Esch-sur-Alzette,P,259,280
+2021,Luxembourg,M,4165,6096
+2021,Diekirch,P,26,61
+2021,Esch-sur-Alzette,M,544,646
+2021,Capellen,X,84,96
+2021,Remich,Q,111,135
+2021,Grevenmacher,Q,150,208
+2021,Esch-sur-Alzette,Q,683,984
+2021,Luxembourg,H,700,1047
+2021,Esch-sur-Alzette,G,517,753
+2021,Luxembourg,P,251,317
+2021,Esch-sur-Alzette,O,120,188
+2021,Luxembourg,N,2773,4931
+2021,Capellen,J,174,228
+2021,Luxembourg,S + T,376,434
+2021,Redange,N,23,34
+2021,Luxembourg,G,900,1062
+2021,Esch-sur-Alzette,K,261,269
+2021,Capellen,M,232,292
+2021,Esch-sur-Alzette,N,733,1683
+2021,Grevenmacher,A + B + C,43,57
+2021,Luxembourg,L,218,243
+2021,Luxembourg,U,369,406
+2021,Grevenmacher,F,106,136
+2021,Esch-sur-Alzette,J,210,247
+2021,Luxembourg,O,421,790
+2021,Diekirch,N,55,138
+2021,Capellen,F,245,349
+2021,Echternach,A + B + C,54,66
+2021,Luxembourg,I,1346,1645
+2021,Esch-sur-Alzette,H,178,237
+2021,Capellen,I,189,237
+2021,Diekirch,I,107,140
+2021,Clervaux,A + B + C,80,89
+2021,Esch-sur-Alzette,S + T,140,151
+2021,Echternach,J,3,3
+2021,Luxembourg,Q,1116,1689
+2021,Esch-sur-Alzette,L,81,88
+2021,Grevenmacher,M,60,63
+2021,Clervaux,N,44,114
+2021,Capellen,A + B + C,75,93
+2021,Capellen,N,109,217
+2021,Remich,F,66,101
+2021,Wiltz,G,64,79
+2021,Mersch,M,165,292
+2021,Remich,X,57,70
+2021,Diekirch,H,38,54
+2021,Luxembourg,A + B + C,329,391
+2021,Wiltz,M,12,13
+2021,Mersch,Q,135,174
+2021,Capellen,Q,161,181
+2021,Diekirch,Q,202,467
+2021,Clervaux,J,45,45
+2021,Vianden,Q,37,88
+2021,Remich,G,75,82
+2021,Esch-sur-Alzette,A + B + C,430,495
+2021,Unknown,R,6,6
+2021,Redange,X,22,25
+2021,Mersch,G,92,96
+2021,Capellen,G,151,160
+2021,Diekirch,F,101,152
+2021,Wiltz,A + B + C,44,48
+2021,Unknown,F,17,25
+2021,Capellen,H,40,67
+2021,Vianden,H,1,1
+2021,Mersch,F,109,144
+2021,Esch-sur-Alzette,I,629,695
+2021,Mersch,A + B + C,169,318
+2021,Diekirch,O,70,324
+2021,Wiltz,X,40,44
+2021,Remich,H,43,65
+2021,Mersch,H,15,22
+2021,Grevenmacher,I,93,108
+2021,Clervaux,I,76,84
+2021,Unknown,J,8,10
+2021,Echternach,M,16,19
+2021,Echternach,N,13,36
+2021,Grevenmacher,N,105,186
+2021,Grevenmacher,P,16,27
+2021,Redange,H,14,22
+2021,Vianden,X,9,9
+2021,Redange,G,73,78
+2021,Remich,M,40,49
+2021,Grevenmacher,K,62,65
+2021,Echternach,Q,51,86
+2021,Diekirch,A + B + C,67,80
+2021,Diekirch,M,31,32
+2021,Echternach,O,6,13
+2021,Wiltz,N,49,100
+2021,Remich,O,5,6
+2021,Clervaux,Q,75,75
+2021,Clervaux,M,31,31
+2021,Grevenmacher,J,86,95
+2021,Grevenmacher,G,83,100
+2021,Grevenmacher,O,20,48
+2021,Remich,I,86,103
+2021,Luxembourg,D + E,72,74
+2021,Mersch,X,49,60
+2021,Vianden,D + E,7,7
+2021,Mersch,D + E,26,28
+2021,Remich,N,52,71
+2021,Capellen,K,70,71
+2021,Wiltz,P,4,5
+2021,Diekirch,K,4,4
+2021,Clervaux,R,21,30
+2021,Mersch,I,108,137
+2021,Remich,A + B + C,28,48
+2021,Diekirch,J,9,9
+2021,Clervaux,S + T,9,9
+2021,Wiltz,F,60,98
+2021,Grevenmacher,L,3,3
+2021,Luxembourg,R,162,179
+2021,Wiltz,O,14,15
+2021,Wiltz,Q,93,136
+2021,Redange,Q,55,73
+2021,Clervaux,F,44,73
+2021,Unknown,M,23,24
+2021,Remich,J,14,14
+2021,Grevenmacher,H,20,29
+2021,Capellen,U,14,14
+2021,Echternach,I,100,115
+2021,Diekirch,G,89,98
+2021,Clervaux,X,37,38
+2021,Echternach,G,25,29
+2021,Mersch,L,10,10
+2021,Remich,R,8,11
+2021,Echternach,R,6,6
+2021,Wiltz,S + T,5,5
+2021,Redange,P,4,6
+2021,Echternach,L,5,5
+2021,Echternach,S + T,13,14
+2021,Remich,K,9,10
+2021,Capellen,L,13,13
+2021,Redange,O,7,8
+2021,Clervaux,G,103,130
+2021,Redange,S + T,11,11
+2021,Wiltz,H,5,7
+2021,Grevenmacher,S + T,16,21
+2021,Clervaux,H,19,50
+2021,Mersch,K,4,4
+2021,Vianden,I,12,15
+2021,Mersch,S + T,28,50
+2021,Unknown,X,5,5
+2021,Diekirch,D + E,12,19
+2021,Redange,F,47,61
+2021,Vianden,A + B + C,5,7
+2021,Esch-sur-Alzette,R,24,28
+2021,Mersch,O,14,15
+2021,Echternach,H,10,11
+2021,Capellen,O,7,9
+2021,Esch-sur-Alzette,D + E,53,58
+2021,Mersch,N,94,172
+2021,Redange,A + B + C,15,16
+2021,Diekirch,S + T,13,13
+2021,Mersch,J,17,17
+2021,Vianden,O,6,6
+2021,Capellen,R,12,15
+2021,Redange,I,46,46
+2021,Capellen,S + T,22,22
+2021,Vianden,N,10,15
+2021,Remich,P,17,20
+2021,Redange,M,7,8
+2021,Clervaux,O,7,9
+2021,Mersch,R,7,7
+2021,Unknown,Q,12,12
+2021,Unknown,K,11,11
+2021,Remich,S + T,16,16
+2021,Capellen,D + E,3,3
+2021,Unknown,I,16,16
+2021,Redange,J,7,7
+2021,Echternach,P,6,11
+2021,Echternach,F,27,39
+2021,Unknown,N,12,12
+2021,Unknown,G,16,18
+2021,Capellen,P,10,16
+2021,Echternach,K,5,5
+2021,Mersch,P,10,11
+2021,Unknown,O,2,2
+2021,Vianden,F,10,10
+2021,Unknown,A + B + C,2,2
+2021,Redange,L,3,3
+2021,Redange,R,2,2
+2021,Wiltz,J,2,2
+2021,Diekirch,L,4,4
+2021,Unknown,P,4,4
+2021,Clervaux,K,4,4
+2021,Diekirch,R,4,4
+2021,Unknown,S + T,4,4
+2021,Clervaux,D + E,1,1
+2021,Clervaux,L,5,5
+2021,Unknown,H,2,2
+2021,Grevenmacher,D + E,3,11
+2021,Vianden,R,1,1
+2021,Vianden,G,2,2
+2021,Wiltz,L,1,1
+2022,Capellen,X,86,102
+2022,Luxembourg,N,3100,4920
+2022,Luxembourg,M,3873,5798
+2022,Grevenmacher,Q,176,270
+2022,Luxembourg,K,4078,4483
+2022,Luxembourg,U,338,367
+2022,Remich,I,111,130
+2022,Luxembourg,I,1620,1962
+2022,Esch-sur-Alzette,F,626,933
+2022,Esch-sur-Alzette,X,324,373
+2022,Luxembourg,P,288,374
+2022,Unknown,Q,45,208
+2022,Mersch,P,16,19
+2022,Luxembourg,L,190,207
+2022,Vianden,Q,23,115
+2022,Esch-sur-Alzette,Q,679,1243
+2022,Diekirch,I,133,176
+2022,Diekirch,X,49,54
+2022,Esch-sur-Alzette,N,929,1876
+2022,Esch-sur-Alzette,K,306,312
+2022,Luxembourg,Q,1191,1989
+2022,Luxembourg,X,673,964
+2022,Diekirch,P,25,42
+2022,Esch-sur-Alzette,M,591,702
+2022,Diekirch,R,7,7
+2022,Luxembourg,G,985,1234
+2022,Mersch,M,92,101
+2022,Grevenmacher,G,118,131
+2022,Luxembourg,J,1576,2098
+2022,Unknown,G,18,38
+2022,Capellen,M,240,254
+2022,Esch-sur-Alzette,I,610,731
+2022,Echternach,Q,66,157
+2022,Clervaux,F,65,76
+2022,Mersch,S + T,28,34
+2022,Capellen,I,229,281
+2022,Luxembourg,H,804,1146
+2022,Esch-sur-Alzette,A + B + C,384,499
+2022,Esch-sur-Alzette,H,165,262
+2022,Diekirch,G,100,126
+2022,Grevenmacher,I,139,167
+2022,Luxembourg,S + T,435,493
+2022,Capellen,K,71,73
+2022,Esch-sur-Alzette,G,539,926
+2022,Esch-sur-Alzette,O,156,182
+2022,Luxembourg,O,424,752
+2022,Wiltz,M,12,12
+2022,Echternach,I,96,106
+2022,Grevenmacher,R,3,3
+2022,Luxembourg,A + B + C,418,488
+2022,Capellen,N,105,135
+2022,Clervaux,A + B + C,75,80
+2022,Wiltz,F,67,142
+2022,Wiltz,I,48,52
+2022,Diekirch,A + B + C,68,84
+2022,Diekirch,O,35,53
+2022,Luxembourg,R,169,186
+2022,Capellen,H,38,126
+2022,Echternach,P,7,8
+2022,Grevenmacher,J,181,188
+2022,Wiltz,P,6,9
+2022,Esch-sur-Alzette,J,305,389
+2022,Mersch,Q,111,121
+2022,Mersch,G,102,120
+2022,Esch-sur-Alzette,P,280,307
+2022,Esch-sur-Alzette,L,71,95
+2022,Grevenmacher,M,68,102
+2022,Luxembourg,F,628,942
+2022,Redange,N,19,20
+2022,Mersch,J,10,10
+2022,Mersch,A + B + C,208,295
+2022,Capellen,Q,145,178
+2022,Grevenmacher,F,108,185
+2022,Grevenmacher,N,141,196
+2022,Redange,X,21,27
+2022,Diekirch,N,61,131
+2022,Wiltz,Q,96,169
+2022,Diekirch,F,91,141
+2022,Capellen,A + B + C,66,86
+2022,Wiltz,X,23,24
+2022,Clervaux,R,15,17
+2022,Remich,F,78,128
+2022,Remich,N,73,160
+2022,Mersch,L,9,10
+2022,Clervaux,Q,78,99
+2022,Echternach,A + B + C,55,60
+2022,Redange,G,49,52
+2022,Capellen,J,258,384
+2022,Remich,A + B + C,28,40
+2022,Capellen,P,22,27
+2022,Wiltz,J,6,10
+2022,Mersch,N,58,81
+2022,Clervaux,G,103,120
+2022,Esch-sur-Alzette,R,41,44
+2022,Remich,X,60,90
+2022,Grevenmacher,A + B + C,69,80
+2022,Echternach,J,4,4
+2022,Grevenmacher,K,58,58
+2022,Clervaux,N,39,60
+2022,Esch-sur-Alzette,S + T,122,138
+2022,Diekirch,Q,203,508
+2022,Wiltz,H,3,4
+2022,Capellen,S + T,21,25
+2022,Grevenmacher,X,57,77
+2022,Echternach,R,5,12
+2022,Mersch,I,137,149
+2022,Mersch,F,99,157
+2022,Redange,F,21,29
+2022,Echternach,G,61,68
+2022,Clervaux,S + T,12,16
+2022,Diekirch,S + T,12,12
+2022,Luxembourg,D + E,67,69
+2022,Grevenmacher,H,21,33
+2022,Unknown,F,20,28
+2022,Remich,Q,106,166
+2022,Mersch,R,5,5
+2022,Echternach,N,42,93
+2022,Clervaux,J,39,39
+2022,Capellen,G,148,165
+2022,Remich,S + T,18,21
+2022,Capellen,F,153,203
+2022,Clervaux,X,43,53
+2022,Remich,H,44,68
+2022,Remich,G,68,75
+2022,Grevenmacher,S + T,12,12
+2022,Clervaux,I,73,95
+2022,Remich,M,24,33
+2022,Unknown,N,5,6
+2022,Vianden,G,4,5
+2022,Redange,R,3,4
+2022,Wiltz,G,50,56
+2022,Echternach,F,21,37
+2022,Esch-sur-Alzette,D + E,55,58
+2022,Echternach,X,52,54
+2022,Clervaux,M,37,38
+2022,Redange,I,40,48
+2022,Redange,J,3,3
+2022,Diekirch,L,10,10
+2022,Mersch,O,19,33
+2022,Diekirch,M,24,25
+2022,Redange,P,6,7
+2022,Remich,L,11,12
+2022,Vianden,D + E,10,10
+2022,Wiltz,N,75,146
+2022,Grevenmacher,P,21,34
+2022,Clervaux,H,18,51
+2022,Grevenmacher,O,20,22
+2022,Mersch,H,6,8
+2022,Vianden,I,12,13
+2022,Echternach,S + T,13,13
+2022,Unknown,X,6,6
+2022,Mersch,D + E,17,20
+2022,Wiltz,O,9,10
+2022,Diekirch,H,31,36
+2022,Wiltz,A + B + C,36,36
+2022,Clervaux,P,5,5
+2022,Vianden,O,10,15
+2022,Unknown,L,2,2
+2022,Echternach,O,9,10
+2022,Redange,S + T,8,9
+2022,Redange,Q,54,77
+2022,Clervaux,O,19,22
+2022,Unknown,I,21,22
+2022,Vianden,X,20,23
+2022,Remich,O,10,10
+2022,Redange,A + B + C,26,28
+2022,Capellen,L,11,13
+2022,Redange,O,7,9
+2022,Vianden,F,9,14
+2022,Unknown,M,13,15
+2022,Capellen,O,15,16
+2022,Mersch,X,41,45
+2022,Remich,R,4,4
+2022,Diekirch,J,9,9
+2022,Unknown,P,2,2
+2022,Remich,J,9,10
+2022,Redange,H,12,49
+2022,Echternach,L,3,3
+2022,Echternach,H,2,2
+2022,Unknown,J,5,8
+2022,Capellen,R,2,3
+2022,Redange,L,1,1
+2022,Unknown,S + T,2,2
+2022,Unknown,O,2,2
+2022,Vianden,N,3,4
+2022,Unknown,A + B + C,5,5
+2022,Remich,P,12,19
+2022,Echternach,K,1,1
+2022,Echternach,M,7,7
+2022,Redange,K,2,2
+2022,Vianden,A + B + C,1,1
+2022,Unknown,R,2,2
+2022,Mersch,K,2,2
+2022,Remich,D + E,2,3
+2022,Unknown,K,19,19
+2022,Diekirch,D + E,4,8
+2022,Wiltz,R,4,4
+2022,Clervaux,K,1,1
+2022,Clervaux,L,2,2
+2022,Wiltz,S + T,6,7
+2022,Grevenmacher,L,3,3
+2022,Vianden,S + T,1,1
+2022,Redange,M,4,5
+2022,Diekirch,K,2,2
+2022,Vianden,H,1,1
+2022,Redange,D + E,2,2
+2022,Wiltz,K,1,1
+2022,Unknown,H,2,2
+2022,Capellen,D + E,2,2
+2022,Clervaux,D + E,1,1
+2022,Grevenmacher,D + E,1,1
+2022,Wiltz,D + E,1,1
+2019,Luxembourg,P,183,203
+2020,Luxembourg,P,219,278
+2020,Unknown,P,6,6
+2019,Diekirch,O,29,34
+2019,Echternach,O,7,7
+2020,Diekirch,O,30,39
+2020,Luxembourg,O,309,566
+2020,Vianden,O,4,8
+2020,Mersch,O,14,14
+2020,Echternach,O,7,7
+2020,Grevenmacher,O,10,10
+2020,Redange,O,11,11
+2020,Unknown,O,4,4
+2019,Esch-sur-Alzette,O,128,210
+2019,Redange,O,22,22
+2019,Grevenmacher,O,13,13
+2019,Luxembourg,O,388,599
+2019,Capellen,O,11,11
+2019,Remich,O,5,5
+2019,Mersch,O,22,27
+2019,Vianden,O,9,14
+2019,Unknown,O,2,2
+2019,Remich,Q,113,153
+2020,Remich,Q,84,106
+2020,Remich,O,5,6
+2019,Clervaux,O,16,20
+2019,Wiltz,O,21,26
+2020,Clervaux,O,12,16
+2020,Esch-sur-Alzette,O,98,129
+2019,Luxembourg,R,84,97
+2020,Luxembourg,R,71,85
+2020,Capellen,R,9,10
+2019,Diekirch,P,23,44
+2020,Diekirch,P,21,61
+2020,Wiltz,O,14,14
+2020,Mersch,L,9,9
+2019,Esch-sur-Alzette,P,394,408
+2020,Esch-sur-Alzette,P,170,192
+2019,Grevenmacher,P,26,35
+2020,Grevenmacher,P,14,32
+2019,Capellen,P,7,7
+2020,Capellen,P,11,12
+2019,Echternach,P,5,6
+2020,Echternach,P,5,9
+2020,Esch-sur-Alzette,M,387,448
+2020,Luxembourg,M,2761,3559
+2019,Clervaux,P,3,3
+2020,Clervaux,P,3,3
+2019,Remich,P,2,2
+2020,Remich,P,3,17
+2019,Luxembourg,L,182,207
+2020,Luxembourg,L,171,185
+2019,Luxembourg,S + T,341,377
+2020,Luxembourg,S + T,293,366
+2020,Luxembourg,U,281,295
+2019,Echternach,Q,39,89
+2019,Luxembourg,U,129,131
+2019,Grevenmacher,Q,131,204
+2020,Luxembourg,Q,865,1334
+2019,Luxembourg,K,2598,2778
+2020,Luxembourg,K,2300,2450
+2020,Esch-sur-Alzette,K,153,169
+2019,Capellen,K,85,85
+2019,Diekirch,K,5,5
+2019,Esch-sur-Alzette,K,89,98
+2019,Remich,K,2,2
+2020,Capellen,O,5,5
+2019,Clervaux,R,15,18
+2019,Luxembourg,Q,1029,1723
+2019,Esch-sur-Alzette,Q,554,977
+2020,Esch-sur-Alzette,Q,586,929
+2019,Esch-sur-Alzette,H,147,231
+2020,Esch-sur-Alzette,H,135,213
+2020,Esch-sur-Alzette,R,35,37
+2019,Luxembourg,F,558,794
+2020,Luxembourg,F,487,724
+2019,Luxembourg,X,540,1055
+2020,Luxembourg,X,451,665
+2019,Remich,A + B + C,19,39
+2019,Luxembourg,A + B + C,205,261
+2020,Luxembourg,A + B + C,152,200
+2019,Capellen,G,112,145
+2019,Esch-sur-Alzette,R,44,69
+2020,Mersch,Q,116,132
+2020,Capellen,Q,130,159
+2020,Echternach,Q,34,87
+2020,Diekirch,Q,177,521
+2020,Redange,Q,43,56
+2020,Grevenmacher,Q,137,196
+2020,Wiltz,Q,63,88
+2020,Vianden,Q,13,50
+2019,Mersch,Q,120,130
+2019,Diekirch,Q,164,383
+2019,Capellen,Q,123,141
+2019,Wiltz,Q,88,113
+2019,Redange,Q,58,68
+2019,Vianden,Q,18,196
+2019,Clervaux,Q,64,72
+2020,Esch-sur-Alzette,X,154,171
+2019,Luxembourg,G,984,1432
+2019,Capellen,L,23,24
+2020,Capellen,L,20,20
+2019,Remich,L,5,5
+2019,Esch-sur-Alzette,D + E,33,40
+2020,Esch-sur-Alzette,D + E,39,46
+2019,Esch-sur-Alzette,A + B + C,305,340
+2020,Esch-sur-Alzette,A + B + C,224,261
+2019,Luxembourg,M,3209,4639
+2019,Grevenmacher,A + B + C,63,75
+2019,Redange,X,19,22
+2019,Luxembourg,D + E,51,55
+2020,Luxembourg,D + E,75,79
+2020,Mersch,D + E,28,29
+2019,Esch-sur-Alzette,G,546,939
+2020,Esch-sur-Alzette,G,454,613
+2019,Echternach,I,100,110
+2020,Echternach,I,73,79
+2019,Redange,A + B + C,24,25
+2020,Redange,A + B + C,15,18
+2019,Mersch,A + B + C,141,327
+2019,Esch-sur-Alzette,X,213,231
+2020,Redange,X,24,27
+2020,Diekirch,X,58,73
+2019,Echternach,X,37,38
+2020,Echternach,X,48,51
+2019,Luxembourg,N,2355,3883
+2019,Luxembourg,J,1107,1508
+2020,Luxembourg,J,960,1149
+2019,Unknown,X,5,6
+2020,Unknown,K,35,37
+2020,Capellen,X,46,52
+2019,Grevenmacher,N,69,189
+2020,Luxembourg,G,648,820
+2019,Wiltz,X,31,32
+2019,Capellen,X,49,50
+2019,Mersch,S + T,16,25
+2020,Mersch,S + T,22,25
+2020,Mersch,A + B + C,126,378
+2019,Diekirch,X,60,64
+2019,Grevenmacher,S + T,12,12
+2020,Grevenmacher,S + T,4,4
+2019,Mersch,M,89,128
+2019,Luxembourg,I,1331,1507
+2020,Remich,I,73,75
+2020,Wiltz,I,38,44
+2020,Luxembourg,I,720,882
+2020,Mersch,I,90,112
+2020,Vianden,I,7,7
+2019,Remich,I,87,90
+2019,Esch-sur-Alzette,I,548,588
+2019,Wiltz,I,54,60
+2019,Unknown,I,14,14
+2019,Mersch,I,101,110
+2020,Grevenmacher,X,39,41
+2019,Esch-sur-Alzette,F,575,841
+2019,Vianden,X,8,8
+2019,Remich,X,66,69
+2020,Remich,X,34,61
+2019,Luxembourg,H,449,743
+2020,Luxembourg,H,393,804
+2019,Vianden,D + E,5,5
+2020,Vianden,D + E,10,10
+2019,Wiltz,D + E,1,1
+2020,Wiltz,N,33,87
+2019,Grevenmacher,X,36,38
+2019,Mersch,X,36,43
+2020,Wiltz,X,29,33
+2020,Clervaux,X,26,38
+2019,Clervaux,X,30,34
+2020,Vianden,X,5,5
+2020,Unknown,I,11,11
+2020,Mersch,X,29,30
+2019,Mersch,G,84,113
+2020,Mersch,G,71,79
+2019,Capellen,A + B + C,59,79
+2020,Diekirch,G,60,68
+2019,Grevenmacher,I,89,98
+2019,Esch-sur-Alzette,S + T,110,116
+2020,Esch-sur-Alzette,S + T,111,117
+2019,Grevenmacher,M,30,34
+2020,Grevenmacher,M,48,49
+2020,Clervaux,F,43,66
+2019,Esch-sur-Alzette,M,465,607
+2020,Unknown,X,18,19
+2020,Remich,A + B + C,7,9
+2020,Grevenmacher,A + B + C,24,28
+2020,Esch-sur-Alzette,F,563,828
+2019,Mersch,H,3,8
+2019,Capellen,H,33,38
+2020,Capellen,H,29,45
+2020,Mersch,H,4,12
+2019,Diekirch,A + B + C,31,36
+2020,Diekirch,A + B + C,49,57
+2019,Capellen,D + E,4,4
+2019,Mersch,F,83,167
+2020,Mersch,F,69,136
+2020,Clervaux,Q,73,80
+2020,Unknown,Q,16,46
+2020,Clervaux,G,70,102
+2020,Remich,R,9,10
+2019,Capellen,F,214,344
+2020,Capellen,F,168,225
+2019,Clervaux,S + T,7,7
+2020,Luxembourg,N,2151,4943
+2019,Grevenmacher,G,50,53
+2019,Esch-sur-Alzette,L,64,72
+2020,Esch-sur-Alzette,L,74,82
+2019,Wiltz,R,4,4
+2019,Diekirch,D + E,4,8
+2020,Diekirch,D + E,8,9
+2019,Unknown,P,1,1
+2019,Grevenmacher,H,14,19
+2020,Grevenmacher,H,4,4
+2019,Diekirch,R,3,3
+2020,Capellen,G,109,153
+2020,Mersch,M,52,57
+2019,Grevenmacher,F,65,87
+2020,Grevenmacher,F,101,132
+2019,Diekirch,F,102,157
+2019,Wiltz,P,2,2
+2020,Wiltz,P,4,8
+2020,Clervaux,A + B + C,57,102
+2020,Capellen,A + B + C,58,67
+2019,Unknown,A + B + C,5,5
+2020,Unknown,A + B + C,5,5
+2020,Diekirch,I,80,104
+2019,Echternach,G,35,35
+2019,Diekirch,G,81,87
+2020,Echternach,G,36,60
+2019,Capellen,M,165,190
+2020,Capellen,M,132,158
+2019,Clervaux,F,61,96
+2020,Diekirch,H,26,32
+2019,Diekirch,H,25,26
+2019,Remich,H,30,35
+2020,Remich,H,24,32
+2019,Unknown,H,12,17
+2020,Grevenmacher,G,51,55
+2020,Grevenmacher,I,63,68
+2019,Diekirch,I,106,121
+2019,Mersch,D + E,14,14
+2019,Remich,R,4,4
+2020,Diekirch,F,102,171
+2019,Clervaux,G,60,83
+2020,Capellen,I,97,122
+2019,Redange,G,58,60
+2020,Redange,G,60,67
+2020,Esch-sur-Alzette,I,325,348
+2019,Clervaux,I,67,73
+2020,Clervaux,I,51,54
+2019,Echternach,A + B + C,51,70
+2020,Echternach,A + B + C,34,37
+2019,Capellen,I,167,209
+2019,Grevenmacher,J,63,64
+2020,Grevenmacher,J,49,51
+2020,Esch-sur-Alzette,J,94,117
+2020,Unknown,M,17,17
+2020,Echternach,S + T,2,2
+2019,Capellen,J,137,176
+2019,Wiltz,A + B + C,24,24
+2020,Wiltz,A + B + C,15,15
+2019,Wiltz,S + T,4,4
+2020,Wiltz,S + T,3,3
+2019,Wiltz,G,48,53
+2020,Esch-sur-Alzette,N,555,1334
+2020,Capellen,N,93,129
+2020,Clervaux,N,20,135
+2019,Esch-sur-Alzette,N,537,1174
+2019,Mersch,N,27,50
+2019,Wiltz,N,44,105
+2019,Diekirch,N,23,43
+2019,Capellen,N,97,212
+2019,Clervaux,N,19,19
+2019,Unknown,G,9,9
+2020,Wiltz,G,47,50
+2019,Vianden,H,1,1
+2020,Vianden,H,1,1
+2020,Unknown,G,10,11
+2019,Remich,D + E,1,1
+2020,Remich,D + E,1,1
+2019,Unknown,Q,5,6
+2020,Clervaux,R,16,24
+2020,Capellen,K,49,50
+2020,Mersch,N,35,46
+2020,Grevenmacher,N,55,133
+2020,Diekirch,N,47,150
+2019,Redange,N,13,14
+2019,Remich,F,54,73
+2020,Remich,F,55,75
+2019,Remich,N,37,50
+2020,Vianden,F,10,10
+2020,Capellen,J,90,115
+2019,Remich,J,8,12
+2019,Clervaux,A + B + C,25,25
+2020,Redange,N,17,18
+2020,Unknown,N,14,18
+2019,Echternach,N,7,13
+2020,Remich,N,30,38
+2020,Echternach,N,7,9
+2019,Unknown,N,7,7
+2019,Redange,F,34,46
+2020,Redange,F,40,49
+2019,Clervaux,M,22,25
+2019,Remich,G,32,34
+2020,Remich,G,43,43
+2019,Unknown,M,5,8
+2019,Wiltz,K,1,1
+2020,Capellen,S + T,18,20
+2019,Echternach,F,30,37
+2020,Echternach,F,27,30
+2020,Wiltz,R,2,2
+2019,Echternach,R,4,11
+2020,Echternach,R,4,6
+2019,Esch-sur-Alzette,J,123,144
+2019,Mersch,P,7,8
+2020,Mersch,P,9,9
+2019,Diekirch,S + T,15,18
+2019,Redange,M,8,9
+2020,Wiltz,F,38,50
+2020,Clervaux,S + T,1,1
+2019,Redange,H,12,24
+2020,Redange,H,8,13
+2020,Mersch,R,3,3
+2019,Wiltz,F,42,51
+2020,Grevenmacher,D + E,3,3
+2020,Echternach,H,8,9
+2019,Unknown,K,3,3
+2020,Unknown,S + T,4,4
+2020,Redange,L,2,2
+2019,Clervaux,H,12,26
+2019,Diekirch,M,22,23
+2020,Unknown,F,18,26
+2019,Remich,M,46,57
+2020,Remich,M,20,21
+2019,Remich,S + T,14,14
+2020,Remich,S + T,11,32
+2019,Vianden,A + B + C,2,2
+2020,Vianden,A + B + C,5,5
+2019,Echternach,M,6,6
+2020,Echternach,M,14,14
+2019,Diekirch,L,8,8
+2019,Grevenmacher,K,28,28
+2020,Grevenmacher,K,31,33
+2020,Wiltz,M,12,12
+2019,Redange,D + E,2,2
+2020,Diekirch,M,14,14
+2019,Wiltz,M,11,17
+2020,Unknown,J,1,1
+2019,Unknown,F,15,27
+2019,Redange,I,53,64
+2019,Redange,S + T,9,9
+2020,Redange,S + T,11,11
+2020,Clervaux,H,12,19
+2020,Clervaux,D + E,1,1
+2020,Capellen,D + E,1,1
+2019,Clervaux,K,1,1
+2020,Unknown,U,2,2
+2019,Redange,P,4,4
+2020,Redange,P,3,3
+2019,Capellen,S + T,14,14
+2020,Redange,D + E,1,1
+2019,Unknown,S + T,3,3
+2019,Redange,K,1,1
+2020,Wiltz,H,6,6
+2019,Clervaux,J,57,61
+2019,Unknown,L,2,4
+2020,Mersch,K,3,3
+2019,Grevenmacher,D + E,3,5
+2019,Vianden,N,10,10
+2019,Echternach,K,5,6
+2020,Unknown,D + E,1,1
+2019,Mersch,L,9,10
+2019,Vianden,F,12,15
+2020,Diekirch,L,6,6
+2020,Remich,J,11,12
+2019,Grevenmacher,L,2,2
+2020,Diekirch,S + T,10,15
+2020,Unknown,R,2,2
+2019,Diekirch,J,6,6
+2020,Diekirch,J,6,7
+2020,Remich,K,4,4
+2020,Redange,M,7,7
+2019,Vianden,G,4,4
+2020,Redange,I,13,17
+2020,Echternach,L,3,4
+2020,Clervaux,M,14,14
+2020,Redange,J,5,5
+2019,Wiltz,H,6,7
+2020,Clervaux,K,2,3
+2019,Mersch,R,7,7
+2019,Mersch,K,3,3
+2020,Remich,L,7,7
+2020,Diekirch,K,2,2
+2019,Echternach,J,3,3
+2020,Clervaux,J,72,73
+2020,Mersch,J,19,19
+2020,Grevenmacher,R,3,3
+2020,Unknown,H,4,4
+2020,Wiltz,L,1,1
+2020,Echternach,J,3,3
+2020,Vianden,N,3,3
+2019,Echternach,S + T,2,2
+2019,Echternach,H,10,13
+2019,Vianden,I,8,9
+2019,Redange,L,4,4
+2020,Clervaux,L,2,2
+2019,Unknown,J,1,1
+2019,Echternach,L,1,1
+2020,Grevenmacher,L,2,2
+2019,Capellen,R,5,5
+2019,Vianden,L,1,1
+2019,Grevenmacher,R,1,1
+2019,Mersch,J,3,4
+2020,Diekirch,R,2,2
+2020,Vianden,G,3,11
+2019,Clervaux,L,2,2
+2019,Unknown,R,1,1
+2020,Wiltz,J,1,1
+2019,Redange,R,2,2
+2020,Redange,R,1,1
+2017,Luxembourg,P,338,374
+2017,Luxembourg,O,428,695
+2017,Capellen,O,10,11
+2018,Luxembourg,P,277,420
+2017,Wiltz,O,19,20
+2017,Diekirch,O,61,71
+2018,Mersch,O,23,25
+2018,Luxembourg,O,367,553
+2017,Redange,O,20,23
+2017,Mersch,O,20,28
+2017,Echternach,O,23,34
+2017,Esch-sur-Alzette,O,99,136
+2017,Luxembourg,R,121,157
+2018,Luxembourg,R,120,152
+2018,Remich,O,8,8
+2018,Unknown,O,3,3
+2018,Diekirch,O,42,51
+2018,Clervaux,O,16,22
+2018,Wiltz,O,20,23
+2018,Echternach,O,2,5
+2018,Esch-sur-Alzette,O,111,151
+2018,Grevenmacher,O,19,20
+2017,Vianden,O,3,4
+2017,Remich,Q,72,104
+2018,Remich,Q,94,130
+2017,Remich,O,18,22
+2018,Redange,O,20,23
+2018,Capellen,O,9,9
+2017,Clervaux,O,13,46
+2017,Diekirch,P,24,25
+2018,Diekirch,P,21,21
+2017,Grevenmacher,O,14,14
+2018,Luxembourg,L,220,273
+2017,Esch-sur-Alzette,P,52,61
+2018,Esch-sur-Alzette,P,171,185
+2017,Grevenmacher,P,22,28
+2018,Grevenmacher,P,20,22
+2018,Capellen,P,11,12
+2017,Echternach,P,6,11
+2018,Echternach,P,2,6
+2017,Luxembourg,M,2663,3269
+2018,Esch-sur-Alzette,M,410,492
+2018,Clervaux,P,2,2
+2017,Luxembourg,Q,919,1625
+2018,Remich,P,3,3
+2018,Vianden,O,4,7
+2017,Luxembourg,L,196,240
+2018,Luxembourg,S + T,309,324
+2017,Esch-sur-Alzette,Q,638,966
+2018,Esch-sur-Alzette,Q,593,964
+2018,Luxembourg,U,70,81
+2017,Luxembourg,U,50,57
+2018,Grevenmacher,Q,119,206
+2017,Luxembourg,K,2476,2600
+2018,Luxembourg,K,3068,3308
+2018,Esch-sur-Alzette,K,149,183
+2018,Diekirch,K,1,1
+2018,Echternach,K,4,4
+2018,Capellen,K,63,63
+2017,Remich,K,3,3
+2017,Esch-sur-Alzette,K,100,121
+2017,Diekirch,K,6,6
+2017,Luxembourg,S + T,312,361
+2018,Luxembourg,Q,960,1884
+2017,Esch-sur-Alzette,H,121,166
+2018,Esch-sur-Alzette,H,137,170
+2018,Esch-sur-Alzette,R,44,46
+2017,Luxembourg,F,597,815
+2018,Luxembourg,F,580,886
+2017,Esch-sur-Alzette,R,41,46
+2017,Remich,A + B + C,14,15
+2018,Remich,A + B + C,27,39
+2017,Luxembourg,A + B + C,221,268
+2018,Luxembourg,A + B + C,278,418
+2017,Capellen,X,75,81
+2018,Esch-sur-Alzette,X,196,212
+2018,Diekirch,Q,164,563
+2018,Mersch,Q,134,145
+2018,Capellen,Q,104,128
+2018,Echternach,Q,40,69
+2018,Clervaux,Q,81,96
+2018,Redange,Q,49,67
+2017,Redange,Q,46,54
+2017,Mersch,Q,153,288
+2017,Echternach,Q,66,88
+2017,Diekirch,Q,171,448
+2017,Capellen,Q,120,146
+2017,Grevenmacher,Q,107,164
+2017,Wiltz,Q,70,100
+2017,Luxembourg,G,1010,1216
+2017,Capellen,L,28,35
+2018,Capellen,L,24,30
+2017,Redange,L,6,6
+2017,Luxembourg,X,491,636
+2017,Esch-sur-Alzette,D + E,38,45
+2017,Esch-sur-Alzette,A + B + C,287,438
+2018,Esch-sur-Alzette,A + B + C,309,371
+2018,Luxembourg,M,2734,3783
+2018,Grevenmacher,A + B + C,79,123
+2018,Redange,X,34,40
+2018,Mersch,D + E,20,21
+2018,Luxembourg,D + E,61,63
+2017,Luxembourg,D + E,58,68
+2017,Mersch,D + E,9,10
+2017,Esch-sur-Alzette,G,471,642
+2018,Esch-sur-Alzette,G,464,652
+2017,Echternach,I,98,122
+2018,Echternach,I,103,111
+2018,Redange,A + B + C,14,15
+2017,Esch-sur-Alzette,S + T,112,118
+2018,Luxembourg,X,442,581
+2018,Esch-sur-Alzette,D + E,33,41
+2018,Redange,D + E,1,1
+2018,Mersch,X,53,55
+2018,Luxembourg,G,883,1232
+2017,Echternach,X,54,56
+2018,Diekirch,X,59,74
+2017,Luxembourg,N,2558,3614
+2018,Luxembourg,N,2723,4802
+2018,Luxembourg,J,1187,1556
+2017,Luxembourg,J,1144,1510
+2018,Unknown,X,5,5
+2018,Remich,X,55,58
+2017,Remich,X,67,69
+2018,Unknown,F,6,6
+2018,Grevenmacher,N,71,91
+2018,Grevenmacher,X,40,47
+2018,Clervaux,X,31,31
+2018,Capellen,X,61,69
+2017,Esch-sur-Alzette,X,221,251
+2018,Mersch,S + T,28,51
+2017,Mersch,X,50,53
+2017,Mersch,A + B + C,122,157
+2018,Mersch,A + B + C,132,234
+2017,Diekirch,X,64,69
+2017,Grevenmacher,S + T,21,24
+2018,Grevenmacher,S + T,20,21
+2017,Wiltz,X,30,30
+2017,Wiltz,S + T,3,3
+2017,Mersch,M,88,114
+2017,Redange,M,8,9
+2017,Esch-sur-Alzette,I,569,622
+2018,Wiltz,I,32,37
+2018,Luxembourg,I,1330,1566
+2018,Remich,I,106,120
+2018,Mersch,I,107,122
+2017,Luxembourg,I,1421,1672
+2017,Mersch,I,128,138
+2017,Remich,I,118,119
+2018,Esch-sur-Alzette,F,501,749
+2017,Esch-sur-Alzette,F,397,588
+2017,Vianden,X,3,3
+2018,Vianden,X,6,6
+2017,Grevenmacher,X,37,40
+2017,Luxembourg,H,386,792
+2018,Luxembourg,H,476,929
+2018,Wiltz,X,27,32
+2017,Capellen,F,142,197
+2018,Capellen,F,158,227
+2017,Echternach,D + E,1,1
+2018,Vianden,D + E,2,2
+2017,Vianden,D + E,6,7
+2017,Wiltz,N,21,29
+2018,Wiltz,N,39,109
+2017,Diekirch,G,111,120
+2018,Diekirch,G,102,115
+2018,Echternach,X,56,57
+2017,Clervaux,X,33,33
+2017,Redange,X,39,47
+2017,Capellen,D + E,9,15
+2018,Capellen,D + E,11,11
+2017,Diekirch,I,139,149
+2017,Mersch,S + T,10,21
+2018,Clervaux,G,86,107
+2017,Mersch,G,94,129
+2018,Mersch,G,110,130
+2017,Capellen,A + B + C,110,122
+2018,Capellen,A + B + C,78,93
+2018,Grevenmacher,I,99,108
+2018,Esch-sur-Alzette,I,556,645
+2018,Esch-sur-Alzette,S + T,84,87
+2018,Grevenmacher,M,21,22
+2018,Clervaux,F,46,76
+2017,Esch-sur-Alzette,M,359,474
+2017,Grevenmacher,M,48,51
+2017,Remich,M,45,48
+2017,Mersch,H,15,19
+2017,Capellen,H,21,29
+2018,Mersch,H,9,31
+2018,Capellen,H,29,38
+2017,Diekirch,A + B + C,56,61
+2018,Diekirch,A + B + C,44,52
+2018,Remich,S + T,9,9
+2017,Clervaux,N,24,41
+2018,Mersch,F,60,103
+2017,Mersch,F,64,94
+2017,Clervaux,Q,84,114
+2017,Remich,G,64,85
+2017,Clervaux,G,80,115
+2017,Grevenmacher,A + B + C,48,69
+2017,Clervaux,S + T,6,7
+2018,Clervaux,S + T,7,11
+2018,Grevenmacher,G,57,59
+2017,Esch-sur-Alzette,L,73,76
+2018,Wiltz,R,2,2
+2017,Diekirch,D + E,9,12
+2018,Diekirch,D + E,3,3
+2017,Grevenmacher,H,18,23
+2018,Grevenmacher,H,25,31
+2018,Capellen,G,161,225
+2018,Mersch,M,70,82
+2017,Grevenmacher,F,64,83
+2018,Grevenmacher,F,91,141
+2017,Wiltz,P,1,1
+2018,Wiltz,P,3,3
+2017,Clervaux,A + B + C,51,67
+2018,Clervaux,R,16,18
+2017,Redange,A + B + C,26,34
+2017,Echternach,G,35,43
+2018,Echternach,G,46,51
+2018,Clervaux,H,8,9
+2017,Esch-sur-Alzette,N,420,739
+2017,Capellen,M,119,138
+2018,Capellen,M,128,187
+2017,Clervaux,F,25,30
+2017,Remich,H,36,56
+2018,Remich,H,32,81
+2017,Grevenmacher,G,70,82
+2018,Diekirch,I,133,150
+2017,Grevenmacher,I,88,90
+2017,Remich,R,9,12
+2017,Diekirch,F,100,129
+2018,Diekirch,F,87,130
+2018,Wiltz,G,45,45
+2017,Wiltz,G,51,56
+2018,Diekirch,R,1,1
+2017,Redange,G,68,70
+2018,Redange,G,55,57
+2017,Clervaux,P,2,2
+2018,Wiltz,S + T,7,8
+2018,Redange,H,8,12
+2018,Remich,G,41,58
+2017,Clervaux,I,60,95
+2018,Clervaux,I,56,58
+2017,Echternach,A + B + C,30,54
+2018,Echternach,A + B + C,78,81
+2018,Diekirch,H,22,30
+2017,Capellen,I,183,210
+2018,Capellen,I,172,186
+2017,Capellen,G,149,170
+2017,Capellen,N,83,157
+2017,Wiltz,M,23,23
+2017,Unknown,X,3,11
+2017,Grevenmacher,J,58,66
+2018,Grevenmacher,J,79,80
+2017,Esch-sur-Alzette,J,79,110
+2017,Grevenmacher,D + E,6,7
+2017,Echternach,S + T,5,5
+2018,Echternach,S + T,8,10
+2017,Vianden,I,12,12
+2018,Unknown,Q,3,3
+2017,Diekirch,H,27,40
+2017,Redange,H,11,15
+2018,Unknown,H,7,11
+2017,Wiltz,I,48,50
+2018,Esch-sur-Alzette,L,62,76
+2017,Wiltz,A + B + C,17,18
+2018,Wiltz,A + B + C,21,21
+2018,Redange,F,41,57
+2018,Esch-sur-Alzette,N,562,878
+2018,Echternach,N,15,22
+2018,Redange,N,21,23
+2018,Remich,N,46,54
+2017,Diekirch,N,60,104
+2017,Capellen,K,65,65
+2018,Vianden,Q,26,153
+2017,Clervaux,R,8,17
+2018,Capellen,N,76,110
+2017,Wiltz,H,6,19
+2018,Wiltz,F,26,40
+2018,Capellen,R,3,3
+2018,Clervaux,N,27,43
+2018,Diekirch,N,52,86
+2018,Mersch,N,35,45
+2017,Mersch,N,51,74
+2017,Grevenmacher,N,66,118
+2017,Remich,N,35,44
+2017,Redange,F,24,35
+2018,Clervaux,A + B + C,36,47
+2017,Capellen,J,74,96
+2018,Capellen,J,185,282
+2018,Wiltz,Q,69,104
+2017,Remich,J,5,5
+2018,Remich,J,4,5
+2018,Remich,R,4,4
+2017,Unknown,N,26,31
+2017,Grevenmacher,L,2,2
+2018,Unknown,N,10,12
+2017,Vianden,N,12,25
+2017,Echternach,N,8,10
+2017,Unknown,M,25,25
+2018,Wiltz,K,1,1
+2018,Capellen,S + T,21,22
+2018,Echternach,F,18,24
+2017,Echternach,R,3,8
+2018,Echternach,R,3,8
+2018,Esch-sur-Alzette,J,126,172
+2018,Mersch,P,4,4
+2017,Mersch,P,12,12
+2017,Capellen,S + T,10,10
+2018,Redange,M,11,11
+2018,Remich,L,11,13
+2017,Remich,F,41,50
+2018,Remich,F,43,67
+2018,Remich,M,25,28
+2018,Wiltz,M,34,39
+2017,Mersch,R,10,10
+2017,Echternach,J,2,2
+2017,Wiltz,F,21,23
+2018,Grevenmacher,D + E,2,2
+2018,Redange,L,1,1
+2017,Clervaux,H,10,12
+2018,Diekirch,M,15,16
+2017,Echternach,F,21,26
+2017,Diekirch,M,24,25
+2018,Vianden,I,7,11
+2017,Clervaux,M,26,36
+2018,Echternach,M,8,8
+2017,Redange,N,14,14
+2018,Mersch,R,6,6
+2017,Mersch,L,5,5
+2018,Mersch,L,15,19
+2017,Vianden,F,6,8
+2017,Grevenmacher,K,22,22
+2018,Grevenmacher,K,28,28
+2018,Redange,R,2,2
+2018,Unknown,P,1,1
+2017,Remich,L,10,12
+2018,Redange,I,36,38
+2018,Unknown,M,2,2
+2017,Clervaux,L,2,2
+2018,Redange,S + T,7,9
+2018,Wiltz,H,7,12
+2018,Diekirch,S + T,23,25
+2018,Clervaux,L,3,3
+2017,Unknown,J,4,38
+2017,Redange,I,40,42
+2017,Redange,J,2,2
+2017,Redange,P,4,4
+2018,Redange,P,3,3
+2017,Unknown,G,3,3
+2017,Redange,D + E,2,2
+2017,Diekirch,L,7,7
+2018,Unknown,A + B + C,1,1
+2017,Redange,S + T,4,4
+2017,Wiltz,R,4,4
+2017,Echternach,M,4,6
+2017,Clervaux,J,5,5
+2018,Clervaux,J,6,6
+2017,Echternach,H,9,12
+2017,Mersch,K,2,2
+2018,Diekirch,L,8,8
+2018,Vianden,F,7,9
+2017,Vianden,Q,29,172
+2017,Diekirch,J,1,1
+2018,Diekirch,J,1,2
+2018,Vianden,G,2,2
+2017,Unknown,K,1,1
+2017,Diekirch,S + T,6,6
+2018,Echternach,L,4,5
+2017,Wiltz,J,1,1
+2018,Clervaux,K,3,3
+2017,Capellen,P,8,8
+2017,Capellen,R,2,2
+2017,Remich,S + T,6,6
+2018,Unknown,I,8,8
+2017,Mersch,J,3,4
+2018,Echternach,J,4,4
+2017,Unknown,Q,1,1
+2017,Wiltz,L,2,2
+2018,Redange,K,2,21
+2018,Clervaux,M,14,27
+2018,Vianden,N,12,16
+2018,Mersch,J,4,7
+2017,Unknown,F,2,4
+2017,Vianden,L,1,1
+2017,Vianden,H,3,4
+2018,Echternach,H,4,4
+2017,Unknown,I,1,1
+2018,Unknown,S + T,1,1
+2018,Mersch,K,3,3
+2018,Vianden,H,1,3
+2018,Remich,K,2,2
+2017,Vianden,K,1,1
+2017,Echternach,L,1,1
+2018,Vianden,S + T,1,1
+2017,Echternach,K,1,1
+2018,Unknown,G,5,6
+2017,Unknown,A + B + C,1,2
+2015,Luxembourg,O,346,578
+2016,Luxembourg,O,418,604
+2016,Diekirch,O,24,29
+2016,Unknown,O,94,133
+2016,Mersch,O,24,29
+2016,Esch-sur-Alzette,O,123,159
+2016,Wiltz,O,7,9
+2016,Vianden,O,6,9
+2015,Unknown,O,65,96
+2015,Mersch,O,22,26
+2015,Esch-sur-Alzette,O,102,197
+2016,Luxembourg,P,378,446
+2015,Luxembourg,P,335,421
+2016,Luxembourg,M,2362,3098
+2016,Clervaux,O,11,24
+2016,Unknown,Q,356,647
+2016,Remich,Q,3,3
+2015,Unknown,Q,328,781
+2015,Luxembourg,R,95,124
+2016,Luxembourg,R,107,131
+2016,Unknown,P,24,32
+2015,Unknown,P,26,42
+2016,Echternach,O,16,24
+2015,Diekirch,O,19,23
+2015,Esch-sur-Alzette,P,31,68
+2016,Esch-sur-Alzette,P,32,43
+2016,Luxembourg,L,171,195
+2015,Luxembourg,L,174,204
+2016,Capellen,O,4,6
+2015,Capellen,P,7,14
+2016,Capellen,P,11,11
+2016,Echternach,P,5,5
+2015,Echternach,P,5,9
+2015,Diekirch,P,11,25
+2016,Diekirch,P,14,29
+2015,Mersch,P,6,6
+2016,Mersch,P,4,4
+2016,Clervaux,P,1,1
+2016,Grevenmacher,P,3,6
+2015,Grevenmacher,P,3,3
+2015,Redange,O,24,29
+2015,Wiltz,O,7,10
+2015,Clervaux,O,3,12
+2016,Redange,O,12,12
+2015,Vianden,O,1,2
+2015,Echternach,O,12,17
+2016,Grevenmacher,O,2,2
+2016,Remich,O,1,4
+2015,Capellen,O,4,3
+2016,Esch-sur-Alzette,Q,493,816
+2016,Clervaux,Q,66,112
+2016,Grevenmacher,Q,42,52
+2016,Redange,Q,38,45
+2015,Mersch,Q,98,463
+2015,Esch-sur-Alzette,Q,398,800
+2016,Luxembourg,U,66,80
+2015,Luxembourg,U,37,39
+2015,Echternach,Q,33,53
+2015,Esch-sur-Alzette,S + T,104,115
+2016,Echternach,S + T,6,6
+2016,Luxembourg,S + T,306,338
+2015,Luxembourg,S + T,256,284
+2016,Luxembourg,Q,709,1614
+2016,Luxembourg,K,2008,2134
+2015,Luxembourg,K,2223,2323
+2016,Unknown,R,12,12
+2015,Unknown,R,10,18
+2016,Unknown,N,237,431
+2015,Unknown,N,334,561
+2015,Esch-sur-Alzette,A + B + C,376,448
+2015,Luxembourg,A + B + C,186,281
+2016,Esch-sur-Alzette,A + B + C,303,356
+2016,Luxembourg,A + B + C,200,225
+2015,Luxembourg,Q,641,1186
+2016,Esch-sur-Alzette,R,28,30
+2015,Esch-sur-Alzette,R,32,36
+2015,Esch-sur-Alzette,H,121,182
+2016,Esch-sur-Alzette,H,116,163
+2016,Capellen,L,15,16
+2016,Redange,L,1,1
+2015,Capellen,L,11,10
+2015,Unknown,A + B + C,104,165
+2016,Unknown,A + B + C,120,161
+2016,Luxembourg,F,440,603
+2015,Luxembourg,F,391,545
+2015,Luxembourg,M,1748,1907
+2015,Luxembourg,G,739,927
+2016,Luxembourg,G,787,975
+2016,Luxembourg,X,430,538
+2015,Esch-sur-Alzette,D + E,24,43
+2016,Esch-sur-Alzette,D + E,39,82
+2016,Diekirch,Q,80,147
+2016,Mersch,Q,127,412
+2015,Diekirch,Q,76,89
+2015,Grevenmacher,Q,30,50
+2015,Capellen,Q,128,147
+2015,Unknown,X,145,153
+2016,Redange,X,26,28
+2015,Luxembourg,X,448,750
+2016,Clervaux,X,41,43
+2016,Echternach,I,95,124
+2016,Luxembourg,D + E,40,55
+2016,Mersch,D + E,22,24
+2015,Luxembourg,D + E,40,54
+2015,Mersch,D + E,13,13
+2015,Unknown,D + E,12,14
+2016,Unknown,D + E,12,13
+2016,Esch-sur-Alzette,G,527,679
+2015,Esch-sur-Alzette,G,472,612
+2015,Echternach,I,63,76
+2016,Esch-sur-Alzette,X,243,295
+2015,Esch-sur-Alzette,X,193,211
+2016,Unknown,X,186,199
+2016,Capellen,X,55,59
+2016,Luxembourg,J,917,1112
+2015,Luxembourg,J,1064,1228
+2015,Echternach,X,53,55
+2016,Echternach,X,75,78
+2015,Mersch,X,38,41
+2015,Luxembourg,N,1931,3614
+2016,Luxembourg,N,2151,3447
+2016,Diekirch,X,46,49
+2015,Diekirch,X,46,49
+2015,Wiltz,X,23,29
+2015,Redange,X,25,27
+2016,Mersch,X,69,73
+2015,Unknown,F,185,227
+2016,Unknown,F,215,291
+2015,Capellen,X,52,57
+2015,Mersch,S + T,8,67
+2015,Clervaux,G,59,86
+2015,Vianden,X,3,3
+2015,Luxembourg,H,363,682
+2016,Luxembourg,H,383,701
+2015,Mersch,A + B + C,111,148
+2016,Mersch,A + B + C,108,155
+2016,Unknown,S + T,39,41
+2016,Luxembourg,I,1381,2082
+2015,Mersch,I,63,68
+2015,Luxembourg,I,871,1132
+2016,Wiltz,I,20,23
+2015,Wiltz,I,16,16
+2015,Unknown,I,223,253
+2016,Mersch,I,99,114
+2016,Vianden,X,3,4
+2016,Remich,X,6,7
+2015,Mersch,M,78,103
+2016,Mersch,M,120,136
+2016,Esch-sur-Alzette,F,396,527
+2015,Esch-sur-Alzette,F,385,518
+2015,Unknown,G,224,250
+2016,Unknown,G,231,261
+2015,Grevenmacher,X,11,11
+2016,Grevenmacher,X,15,16
+2016,Vianden,D + E,1,1
+2015,Diekirch,F,52,55
+2016,Capellen,F,166,227
+2015,Clervaux,X,21,21
+2016,Wiltz,X,34,35
+2016,Capellen,Q,131,152
+2015,Capellen,D + E,6,12
+2016,Capellen,D + E,9,11
+2016,Mersch,G,92,100
+2015,Mersch,G,104,132
+2016,Unknown,I,333,385
+2016,Grevenmacher,M,15,16
+2015,Unknown,M,184,187
+2015,Wiltz,D + E,2,3
+2016,Wiltz,D + E,3,4
+2016,Esch-sur-Alzette,S + T,82,89
+2015,Capellen,A + B + C,90,100
+2016,Capellen,A + B + C,95,105
+2016,Clervaux,F,49,66
+2015,Capellen,U,1,1
+2015,Unknown,H,61,112
+2016,Unknown,H,49,74
+2015,Grevenmacher,M,7,7
+2016,Capellen,H,30,38
+2016,Mersch,H,4,5
+2015,Capellen,H,18,20
+2016,Clervaux,A + B + C,60,68
+2015,Clervaux,A + B + C,46,79
+2016,Mersch,F,79,102
+2015,Mersch,F,73,99
+2015,Clervaux,Q,51,68
+2015,Clervaux,N,48,65
+2016,Clervaux,N,45,52
+2015,Clervaux,S + T,3,8
+2016,Clervaux,S + T,2,4
+2016,Capellen,G,159,267
+2016,Grevenmacher,H,7,7
+2016,Esch-sur-Alzette,M,407,454
+2015,Esch-sur-Alzette,M,407,512
+2015,Grevenmacher,F,46,51
+2016,Grevenmacher,F,28,36
+2015,Capellen,F,135,191
+2015,Clervaux,F,33,40
+2015,Esch-sur-Alzette,N,951,2484
+2016,Clervaux,G,55,65
+2015,Clervaux,H,14,22
+2015,Grevenmacher,N,20,63
+2015,Capellen,M,124,143
+2016,Remich,H,5,16
+2016,Esch-sur-Alzette,I,575,662
+2016,Clervaux,I,57,59
+2016,Diekirch,F,49,64
+2016,Mersch,S + T,13,72
+2015,Echternach,F,34,57
+2015,Esch-sur-Alzette,I,368,422
+2016,Wiltz,G,34,34
+2016,Echternach,R,8,14
+2015,Echternach,R,3,9
+2015,Redange,Q,23,31
+2015,Clervaux,I,39,39
+2015,Diekirch,G,42,44
+2016,Diekirch,G,45,46
+2015,Echternach,A + B + C,33,79
+2016,Echternach,A + B + C,45,63
+2015,Capellen,I,174,227
+2015,Redange,H,4,4
+2016,Redange,H,18,24
+2016,Grevenmacher,I,40,40
+2016,Capellen,J,105,123
+2015,Capellen,J,118,155
+2016,Unknown,J,97,111
+2016,Capellen,I,194,219
+2015,Capellen,G,146,177
+2015,Esch-sur-Alzette,K,103,110
+2016,Esch-sur-Alzette,K,155,213
+2016,Capellen,S + T,16,17
+2015,Unknown,J,89,108
+2015,Unknown,K,54,58
+2016,Unknown,K,56,81
+2016,Redange,A + B + C,18,18
+2016,Grevenmacher,G,27,31
+2015,Unknown,S + T,31,37
+2015,Grevenmacher,I,24,25
+2015,Esch-sur-Alzette,J,81,104
+2015,Clervaux,R,18,27
+2016,Clervaux,R,16,28
+2016,Esch-sur-Alzette,L,72,77
+2015,Esch-sur-Alzette,L,45,48
+2016,Vianden,G,2,2
+2016,Redange,F,36,56
+2015,Capellen,S + T,14,13
+2015,Grevenmacher,A + B + C,19,24
+2015,Echternach,G,48,63
+2016,Remich,S + T,2,2
+2016,Echternach,Q,40,67
+2015,Diekirch,N,64,79
+2015,Capellen,N,80,160
+2016,Esch-sur-Alzette,N,940,1684
+2015,Echternach,N,19,42
+2016,Capellen,N,134,185
+2016,Wiltz,N,22,23
+2016,Diekirch,N,20,23
+2016,Grevenmacher,N,23,42
+2016,Diekirch,H,4,6
+2016,Remich,F,2,2
+2015,Unknown,L,37,39
+2015,Grevenmacher,G,19,23
+2016,Redange,S + T,6,6
+2016,Mersch,N,51,69
+2015,Wiltz,G,22,23
+2015,Wiltz,S + T,3,2
+2016,Wiltz,S + T,2,2
+2016,Diekirch,I,62,71
+2016,Unknown,M,183,234
+2016,Capellen,K,65,67
+2015,Capellen,K,56,56
+2016,Capellen,R,2,2
+2015,Capellen,R,2,2
+2016,Echternach,N,19,28
+2015,Wiltz,H,1,1
+2016,Wiltz,H,2,2
+2016,Redange,N,14,15
+2015,Mersch,N,46,55
+2015,Wiltz,N,11,17
+2015,Redange,N,10,11
+2015,Redange,F,20,22
+2015,Redange,A + B + C,16,22
+2016,Clervaux,D + E,1,1
+2015,Diekirch,A + B + C,12,13
+2016,Diekirch,A + B + C,26,27
+2016,Vianden,F,3,3
+2016,Echternach,G,37,51
+2016,Mersch,J,4,5
+2016,Wiltz,J,1,1
+2016,Redange,G,44,45
+2015,Clervaux,J,25,33
+2015,Mersch,K,6,6
+2016,Mersch,K,3,3
+2015,Redange,G,32,34
+2015,Clervaux,L,7,7
+2016,Redange,I,17,17
+2015,Wiltz,F,19,24
+2016,Grevenmacher,A + B + C,21,24
+2015,Echternach,S + T,1,1
+2016,Remich,G,4,8
+2015,Mersch,R,6,6
+2016,Mersch,R,5,5
+2015,Diekirch,D + E,2,2
+2016,Grevenmacher,J,7,8
+2016,Esch-sur-Alzette,J,94,123
+2016,Remich,L,3,3
+2016,Unknown,L,32,36
+2016,Diekirch,J,4,4
+2015,Diekirch,J,3,3
+2016,Clervaux,M,32,34
+2016,Echternach,F,27,29
+2016,Capellen,M,100,119
+2016,Clervaux,H,7,9
+2015,Grevenmacher,H,6,9
+2016,Wiltz,A + B + C,3,3
+2016,Echternach,L,5,5
+2015,Diekirch,I,50,53
+2015,Diekirch,R,1,1
+2015,Grevenmacher,S + T,5,6
+2015,Echternach,K,2,2
+2015,Vianden,Q,16,267
+2015,Vianden,A + B + C,3,3
+2015,Echternach,M,6,6
+2015,Mersch,H,9,11
+2016,Clervaux,L,4,4
+2016,Mersch,L,5,6
+2015,Mersch,L,5,5
+2016,Redange,R,3,4
+2015,Wiltz,Q,2,2
+2016,Wiltz,Q,11,14
+2016,Wiltz,M,24,46
+2016,Wiltz,F,6,9
+2015,Diekirch,M,7,7
+2015,Clervaux,M,21,21
+2016,Diekirch,M,16,17
+2016,Remich,M,2,2
+2015,Redange,S + T,7,7
+2016,Vianden,S + T,1,1
+2016,Grevenmacher,L,3,3
+2015,Wiltz,M,3,3
+2015,Diekirch,S + T,10,10
+2016,Diekirch,S + T,8,8
+2015,Diekirch,H,2,3
+2016,Remich,I,3,3
+2015,Redange,P,2,7
+2016,Redange,P,2,2
+2016,Echternach,H,4,6
+2015,Vianden,F,2,4
+2016,Echternach,M,1,1
+2015,Clervaux,K,2,2
+2016,Clervaux,K,4,4
+2016,Diekirch,L,2,3
+2016,Diekirch,K,1,1
+2016,Vianden,Q,18,195
+2015,Mersch,J,3,3
+2015,Vianden,N,1,1
+2016,Remich,N,4,5
+2015,Redange,M,4,5
+2015,Vianden,G,3,3
+2015,Wiltz,A + B + C,1,1
+2016,Grevenmacher,S + T,5,5
+2016,Wiltz,R,2,2
+2015,Wiltz,R,1,2
+2016,Clervaux,J,10,10
+2016,Redange,K,2,2
+2015,Redange,I,13,14
+2015,Redange,R,1,1
+2016,Wiltz,L,1,1
+2016,Redange,M,4,4
+2015,Echternach,L,1,1
+2016,Redange,J,1,1
+2015,Grevenmacher,J,2,2
+2015,Grevenmacher,L,1,1
+2015,Diekirch,K,1,1
+2015,Echternach,H,1,2
+2015,Clervaux,D + E,1,1
+2015,Vianden,I,5,5
+2015,Echternach,J,2,4
+2016,Vianden,I,1,1
+2016,Vianden,N,8,8
+2016,Vianden,L,1,1
