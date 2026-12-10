@@ -32,3 +32,11 @@ All charts use Observable Plot and react to the filters; hover for tooltips.
 * Hidden OJS cells must use `//| output: false`. `include: false` drops the cell entirely.
 * Don't write `x = ({ ... })` at the top level of an OJS cell: it comes out undefined.
   Use `x = { return { ... } }`.
+
+## Deploy (GitHub Pages)
+
+`.github/workflows/deploy-pages.yml` renders the dashboard and publishes it to GitHub Pages
+on every push to `main` (pushes to other branches do nothing). It can also be started by hand
+from the Actions tab, but only on `main`.
+
+One-time setup: in the repo, **Settings → Pages → Build and deployment → Source: GitHub Actions**.
