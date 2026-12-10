@@ -1,0 +1,14 @@
+# Quarto output
+dashboard.html
+dashboard_files/
+/.quarto/
+*_cache/
+_freeze/
+
+# Generated data (reproducible: Rscript R/generate_data.R)
+data/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/

@@ -1,0 +1,163 @@
+---
+title: "Sales Dashboard (synthetic data)"
+format:
+  dashboard:
+    orientation: rows
+    nav-buttons: []
+---
+
+```{r}
+#| include: false
+# R side: load the synthetic data produced by R/generate_data.R
+# and hand it over to Observable JS.
+library(readr)
+if (!file.exists("data/daily_sales.csv")) source("R/generate_data.R")
+daily  <- read_csv("data/daily_sales.csv", show_col_types = FALSE)
+orders <- read_csv("data/orders.csv",      show_col_types = FALSE)
+ojs_define(daily_raw = daily, orders_raw = orders)
+```
+
+
+# {.sidebar}
+
+```{ojs}
+//| output: false
+daily = transpose(daily_raw).map(d => ({...d, date: new Date(d.date)}))
+orders = transpose(orders_raw).map(d => ({...d, date: new Date(d.date)}))
+
+regions  = ["North", "South", "West"]
+products = ["Laptops", "Phones", "Tablets", "Accessories", "Monitors"]
+
+regionColor = { return {domain: regions, range: ["#257de0", "#f47230", "#00b894"], legend: true} }
+single = "#257de0"
+
+fmtMoney = v => "$" + d3.format(",.0f")(v)
+fmtShort = v => "$" + d3.format(".3~s")(v).replace("G", "B")
+```
+
+```{ojs}
+viewof selRegions = Inputs.checkbox(regions, {label: "Regions", value: regions})
+viewof startDate  = Inputs.date({label: "From", value: "2025-01-01", min: "2025-01-01", max: "2026-11-30"})
+viewof endDate    = Inputs.date({label: "To",   value: "2026-11-30", min: "2025-01-01", max: "2026-11-30"})
+viewof selProduct = Inputs.select(["All products", ...products], {label: "Product (histogram)"})
+```
+
+::: {.callout-note}
+All figures are **simulated**: see `R/generate_data.R`.
+:::
+
+```{ojs}
+//| output: false
+inRange = d => selRegions.includes(d.region) && d.date >= startDate && d.date <= endDate
+dailyF  = daily.filter(inRange)
+ordersF = orders.filter(inRange)
+```
+
+# Overview
+
+## Row {height=20%}
+
+```{ojs}
+//| title: Key figures
+{
+  const rev = d3.sum(dailyF, d => d.revenue)
+  const ord = d3.sum(dailyF, d => d.orders)
+  const ad  = d3.sum(dailyF, d => d.ad_spend)
+  const tile = (label, value) => html`<div style="flex:1;padding:0 1rem">
+      <div style="font-size:.85rem;opacity:.7">${label}</div>
+      <div style="font-size:1.6rem;font-weight:600;line-height:1.2">${value}</div></div>`
+  return html`<div style="display:flex;gap:1rem">
+    ${tile("Revenue", fmtShort(rev))}
+    ${tile("Orders", d3.format(",")(ord))}
+    ${tile("Ad spend", fmtShort(ad))}
+    ${tile("Revenue / ad $", ad ? d3.format(".1f")(rev / ad) : "–")}
+  </div>`
+}
+```
+
+## Row {height=42%}
+
+```{ojs}
+//| title: Monthly revenue by region (line)
+{
+  const monthly = d3.flatRollup(dailyF, v => d3.sum(v, d => d.revenue),
+                    d => d3.utcMonth(d.date), d => d.region)
+                    .map(([month, region, revenue]) => ({month, region, revenue}))
+  return Plot.plot({
+    marginLeft: 60,
+    color: regionColor,
+    y: {grid: true, label: "Revenue", tickFormat: fmtShort},
+    x: {label: null},
+    marks: [
+      Plot.ruleY([0]),
+      Plot.line(monthly, {x: "month", y: "revenue", stroke: "region", strokeWidth: 2}),
+      Plot.dot(monthly, {x: "month", y: "revenue", fill: "region", r: 3}),
+      Plot.crosshairX(monthly, {x: "month", y: "revenue"}),
+      Plot.tip(monthly, Plot.pointerX({x: "month", y: "revenue", stroke: "region",
+        title: d => `${d.region} · ${d3.utcFormat("%b %Y")(d.month)}\n${fmtMoney(d.revenue)}`}))
+    ]
+  })
+}
+```
+
+```{ojs}
+//| title: Ad spend vs revenue, daily (scatter)
+Plot.plot({
+  marginLeft: 60,
+  color: regionColor,
+  x: {label: "Ad spend ($)", grid: true},
+  y: {label: "Revenue", grid: true, tickFormat: fmtShort},
+  marks: [
+    Plot.dot(dailyF, {x: "ad_spend", y: "revenue", fill: "region", r: 4,
+                      fillOpacity: 0.6, stroke: "white", strokeWidth: 0.5}),
+    Plot.linearRegressionY(dailyF, {x: "ad_spend", y: "revenue", stroke: "region"}),
+    Plot.tip(dailyF, Plot.pointer({x: "ad_spend", y: "revenue",
+      title: d => `${d.region} · ${d3.utcFormat("%d %b %Y")(d.date)}\nAd spend ${fmtMoney(d.ad_spend)}\nRevenue ${fmtMoney(d.revenue)}`}))
+  ]
+})
+```
+
+## Row {height=42%}
+
+```{ojs}
+//| title: Revenue by product (bar)
+{
+  const byProduct = d3.rollups(ordersF, v => d3.sum(v, d => d.order_value), d => d.product)
+                      .map(([product, value]) => ({product, value}))
+  return Plot.plot({
+    marginLeft: 90, marginRight: 60,
+    x: {label: "Sampled order value", grid: true, tickFormat: fmtShort},
+    y: {label: null},
+    marks: [
+      Plot.barX(byProduct, {y: "product", x: "value", fill: single, rx2: 4,
+                            sort: {y: "-x"}, insetTop: 1, insetBottom: 1}),
+      Plot.text(byProduct, {y: "product", x: "value", text: d => fmtShort(d.value),
+                            dx: 6, textAnchor: "start", fill: "currentColor"}),
+      Plot.ruleX([0]),
+      Plot.tip(byProduct, Plot.pointerY({y: "product", x: "value",
+        title: d => `${d.product}\n${fmtMoney(d.value)}`}))
+    ]
+  })
+}
+```
+
+```{ojs}
+//| title: Distribution of order values (histogram)
+{
+  const data = selProduct === "All products" ? ordersF
+             : ordersF.filter(d => d.product === selProduct)
+  return Plot.plot({
+    marginLeft: 50,
+    x: {label: "Order value ($)", type: selProduct === "All products" ? "log" : "linear"},
+    y: {label: "Orders", grid: true},
+    marks: [
+      Plot.rectY(data, Plot.binX({y: "count"},
+        {x: "order_value", fill: single, inset: 1, ry2: 4,
+         thresholds: selProduct === "All products"
+           ? d3.range(1, 4.31, 0.1).map(e => 10 ** e) : 30,
+         tip: true})),
+      Plot.ruleY([0])
+    ]
+  })
+}
+```
