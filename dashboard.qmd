@@ -1,5 +1,5 @@
 ---
-title: "Sales Dashboard (synthetic data)"
+title: "Skills in ADEM job vacancies (Luxembourg)"
 format:
   dashboard:
     orientation: rows
@@ -8,13 +8,16 @@ format:
 
 ```{r}
 #| include: false
-# R side: load the synthetic data produced by R/generate_data.R
-# and hand it over to Observable JS.
+# R side: load the aggregates produced by R/fetch_data.R (open data from
+# data.public.lu) and hand them over to Observable JS.
 library(readr)
-if (!file.exists("data/daily_sales.csv")) source("R/generate_data.R")
-daily  <- read_csv("data/daily_sales.csv", show_col_types = FALSE)
-orders <- read_csv("data/orders.csv",      show_col_types = FALSE)
-ojs_define(daily_raw = daily, orders_raw = orders)
+tables <- c("sectors", "monthly", "canton", "occupation", "n_skills", "skills")
+paths  <- file.path("data", paste0(tables, ".csv"))
+if (!all(file.exists(paths))) source("R/fetch_data.R")
+d <- lapply(setNames(paths, tables), read_csv, show_col_types = FALSE,
+            col_types = cols(nace_code = col_character()))
+ojs_define(sectors_raw = d$sectors, monthly_raw = d$monthly, canton_raw = d$canton,
+           occupation_raw = d$occupation, nskills_raw = d$n_skills, skills_raw = d$skills)
 ```
 
 
@@ -22,55 +25,86 @@ ojs_define(daily_raw = daily, orders_raw = orders)
 
 ```{ojs}
 //| output: false
-daily = transpose(daily_raw).map(d => ({...d, date: new Date(d.date)}))
-orders = transpose(orders_raw).map(d => ({...d, date: new Date(d.date)}))
+sectors    = transpose(sectors_raw)
+monthly    = transpose(monthly_raw).map(d => ({...d, date: new Date(Date.UTC(d.year, d.month - 1, 1))}))
+cantonT    = transpose(canton_raw)
+occupation = transpose(occupation_raw)
+nskills    = transpose(nskills_raw)
+skillsT    = transpose(skills_raw)
 
-regions  = ["North", "South", "West"]
-products = ["Laptops", "Phones", "Tablets", "Accessories", "Monitors"]
+sectorName = new Map(sectors.map(d => [d.nace_code, d.nace_short]))
+years      = d3.range(d3.min(monthly, d => d.year), d3.max(monthly, d => d.year) + 1)
 
-regionColor = { return {domain: regions, range: ["#257de0", "#f47230", "#00b894"], legend: true} }
-single = "#257de0"
+// ADEM: ads stay open ~2 months and open ads are not published,
+// so the last 3 months in the file are incomplete.
+lastMonth       = d3.max(monthly, d => d.date)
+incompleteFrom  = d3.utcMonth.offset(lastMonth, -2)
 
-fmtMoney = v => "$" + d3.format(",.0f")(v)
-fmtShort = v => "$" + d3.format(".3~s")(v).replace("G", "B")
+// Reference palette (categorical slots 1-4 + neutral)
+palette = ["#257de0", "#f47230", "#00b894", "#f2a600"]
+single  = palette[0]
+muted   = "#b3b3b3"
+
+fmtInt = d3.format(",")
+fmtPct = d3.format(".0%")
 ```
 
 ```{ojs}
-viewof selRegions = Inputs.checkbox(regions, {label: "Regions", value: regions})
-viewof startDate  = Inputs.date({label: "From", value: "2025-01-01", min: "2025-01-01", max: "2026-11-30"})
-viewof endDate    = Inputs.date({label: "To",   value: "2026-11-30", min: "2025-01-01", max: "2026-11-30"})
-viewof selProduct = Inputs.select(["All products", ...products], {label: "Product (histogram)"})
+viewof fromYear = Inputs.select(years, {label: "From", value: years[0], format: String})
+viewof toYear   = Inputs.select(years, {label: "To",   value: years.at(-1), format: String})
+viewof sector   = Inputs.select(["All", ...sectors.map(d => d.nace_code)],
+                    {label: "Sector", format: c => c === "All" ? "All sectors" : sectorName.get(c)})
+```
+
+```{ojs}
+//| output: false
+skillOptions = d3.rollups(skillsT, v => d3.sum(v, d => d.vacancies), d => d.skill)
+                 .sort((a, b) => b[1] - a[1]).map(d => d[0])
+```
+
+```{ojs}
+viewof chosenSkills = Inputs.select(skillOptions, {multiple: 6, value: ["English", "French", "German"],
+                        label: "Skills over time (pick up to 4)"})
 ```
 
 ::: {.callout-note}
-All figures are **simulated**: see `R/generate_data.R`.
+**Source:** [ADEM via data.public.lu](https://data.public.lu/fr/datasets/skills-required-in-adem-job-vacancies/),
+vacancies published 2015 to 2026. Skills are detected automatically in the ad text and mapped to ESCO.
+The last ~3 months are incomplete (open ads are not published).
 :::
 
 ```{ojs}
 //| output: false
-inRange = d => selRegions.includes(d.region) && d.date >= startDate && d.date <= endDate
-dailyF  = daily.filter(inRange)
-ordersF = orders.filter(inRange)
+y0 = Math.min(fromYear, toYear)
+y1 = Math.max(fromYear, toYear)
+inYears  = d => d.year >= y0 && d.year <= y1
+inSector = d => sector === "All" || d.nace_code === sector
+keep     = d => inYears(d) && inSector(d)
+
+monthlyF = monthly.filter(keep)
+totalVac = d3.sum(monthlyF, d => d.vacancies)
+nskillsF = nskills.filter(keep)
+skillsF  = skillsT.filter(keep)
 ```
 
 # Overview
 
-## Row {height=20%}
+## Row {height=18%}
 
 ```{ojs}
 //| title: Key figures
 {
-  const rev = d3.sum(dailyF, d => d.revenue)
-  const ord = d3.sum(dailyF, d => d.orders)
-  const ad  = d3.sum(dailyF, d => d.ad_spend)
+  const pos     = d3.sum(monthlyF, d => d.positions)
+  const withSk  = d3.sum(nskillsF.filter(d => d.n_skills > 0), d => d.vacancies)
+  const meanSk  = d3.sum(nskillsF, d => d.n_skills * d.vacancies) / totalVac
   const tile = (label, value) => html`<div style="flex:1;padding:0 1rem">
       <div style="font-size:.85rem;opacity:.7">${label}</div>
       <div style="font-size:1.6rem;font-weight:600;line-height:1.2">${value}</div></div>`
   return html`<div style="display:flex;gap:1rem">
-    ${tile("Revenue", fmtShort(rev))}
-    ${tile("Orders", d3.format(",")(ord))}
-    ${tile("Ad spend", fmtShort(ad))}
-    ${tile("Revenue / ad $", ad ? d3.format(".1f")(rev / ad) : "–")}
+    ${tile("Vacancies", fmtInt(totalVac))}
+    ${tile("Positions offered", fmtInt(pos))}
+    ${tile("Vacancies with ≥ 1 skill detected", totalVac ? fmtPct(withSk / totalVac) : "–")}
+    ${tile("Skills per vacancy (mean)", totalVac ? d3.format(".1f")(meanSk) : "–")}
   </div>`
 }
 ```
@@ -78,85 +112,173 @@ ordersF = orders.filter(inRange)
 ## Row {height=42%}
 
 ```{ojs}
-//| title: Monthly revenue by region (line)
+//| title: Vacancies published per month
 {
-  const monthly = d3.flatRollup(dailyF, v => d3.sum(v, d => d.revenue),
-                    d => d3.utcMonth(d.date), d => d.region)
-                    .map(([month, region, revenue]) => ({month, region, revenue}))
+  const byMonth = d3.rollups(monthlyF, v => d3.sum(v, d => d.vacancies), d => +d.date)
+                    .map(([t, vacancies]) => ({date: new Date(t), vacancies}))
+                    .sort((a, b) => a.date - b.date)
+  const complete   = byMonth.filter(d => d.date < incompleteFrom)
+  const incomplete = byMonth.filter(d => d.date >= d3.utcMonth.offset(incompleteFrom, -1))
   return Plot.plot({
-    marginLeft: 60,
-    color: regionColor,
-    y: {grid: true, label: "Revenue", tickFormat: fmtShort},
+    marginLeft: 50, height: 260,
+    y: {grid: true, label: "Vacancies", tickFormat: "s"},
     x: {label: null},
     marks: [
       Plot.ruleY([0]),
-      Plot.line(monthly, {x: "month", y: "revenue", stroke: "region", strokeWidth: 2}),
-      Plot.dot(monthly, {x: "month", y: "revenue", fill: "region", r: 3}),
-      Plot.crosshairX(monthly, {x: "month", y: "revenue"}),
-      Plot.tip(monthly, Plot.pointerX({x: "month", y: "revenue", stroke: "region",
-        title: d => `${d.region} · ${d3.utcFormat("%b %Y")(d.month)}\n${fmtMoney(d.revenue)}`}))
+      Plot.line(complete,   {x: "date", y: "vacancies", stroke: single, strokeWidth: 2}),
+      Plot.line(incomplete, {x: "date", y: "vacancies", stroke: muted, strokeWidth: 2,
+                             strokeDasharray: "4,3"}),
+      Plot.text(incomplete.slice(-1), {x: "date", y: "vacancies", text: () => "incomplete",
+                             dy: -10, textAnchor: "end", fill: "currentColor", fillOpacity: 0.6}),
+      Plot.crosshairX(byMonth, {x: "date", y: "vacancies"}),
+      Plot.tip(byMonth, Plot.pointerX({x: "date", y: "vacancies",
+        title: d => `${d3.utcFormat("%B %Y")(d.date)}\n${fmtInt(d.vacancies)} vacancies` +
+                    (d.date >= incompleteFrom ? "\n(incomplete month)" : "")}))
     ]
   })
 }
 ```
 
 ```{ojs}
-//| title: Ad spend vs revenue, daily (scatter)
-Plot.plot({
-  marginLeft: 60,
-  color: regionColor,
-  x: {label: "Ad spend ($)", grid: true},
-  y: {label: "Revenue", grid: true, tickFormat: fmtShort},
-  marks: [
-    Plot.dot(dailyF, {x: "ad_spend", y: "revenue", fill: "region", r: 4,
-                      fillOpacity: 0.6, stroke: "white", strokeWidth: 0.5}),
-    Plot.linearRegressionY(dailyF, {x: "ad_spend", y: "revenue", stroke: "region"}),
-    Plot.tip(dailyF, Plot.pointer({x: "ad_spend", y: "revenue",
-      title: d => `${d.region} · ${d3.utcFormat("%d %b %Y")(d.date)}\nAd spend ${fmtMoney(d.ad_spend)}\nRevenue ${fmtMoney(d.revenue)}`}))
-  ]
-})
-```
-
-## Row {height=42%}
-
-```{ojs}
-//| title: Revenue by product (bar)
+//| title: Vacancies by sector (sector filter highlights)
 {
-  const byProduct = d3.rollups(ordersF, v => d3.sum(v, d => d.order_value), d => d.product)
-                      .map(([product, value]) => ({product, value}))
+  const data = d3.rollups(monthly.filter(inYears), v => d3.sum(v, d => d.vacancies), d => d.nace_code)
+                 .map(([code, vacancies]) => ({code, name: sectorName.get(code), vacancies}))
   return Plot.plot({
-    marginLeft: 90, marginRight: 60,
-    x: {label: "Sampled order value", grid: true, tickFormat: fmtShort},
+    marginLeft: 230, marginRight: 50, height: 22 * data.length + 40,
+    x: {label: "Vacancies", grid: true, tickFormat: "s"},
     y: {label: null},
     marks: [
-      Plot.barX(byProduct, {y: "product", x: "value", fill: single, rx2: 4,
-                            sort: {y: "-x"}, insetTop: 1, insetBottom: 1}),
-      Plot.text(byProduct, {y: "product", x: "value", text: d => fmtShort(d.value),
-                            dx: 6, textAnchor: "start", fill: "currentColor"}),
+      Plot.barX(data, {y: "name", x: "vacancies", sort: {y: "-x"}, rx2: 4, insetTop: 1, insetBottom: 1,
+                       fill: d => sector === "All" || d.code === sector ? single : muted}),
+      Plot.text(data, {y: "name", x: "vacancies", text: d => d3.format(".3s")(d.vacancies),
+                       dx: 4, textAnchor: "start", fill: "currentColor"}),
       Plot.ruleX([0]),
-      Plot.tip(byProduct, Plot.pointerY({y: "product", x: "value",
-        title: d => `${d.product}\n${fmtMoney(d.value)}`}))
+      Plot.tip(data, Plot.pointerY({y: "name", x: "vacancies",
+        title: d => `${d.name}\n${fmtInt(d.vacancies)} vacancies (${fmtPct(d.vacancies / d3.sum(data, e => e.vacancies))})`}))
+    ]
+  })
+}
+```
+
+## Row {height=40%}
+
+```{ojs}
+//| title: Vacancies by canton of work
+{
+  const data = d3.rollups(cantonT.filter(keep), v => d3.sum(v, d => d.vacancies), d => d.canton)
+                 .map(([canton, vacancies]) => ({canton, vacancies}))
+  return Plot.plot({
+    marginLeft: 110, marginRight: 50, height: 22 * data.length + 40,
+    x: {label: "Vacancies", grid: true, tickFormat: "s"},
+    y: {label: null},
+    marks: [
+      Plot.barX(data, {y: "canton", x: "vacancies", fill: single, sort: {y: "-x"},
+                       rx2: 4, insetTop: 1, insetBottom: 1}),
+      Plot.text(data, {y: "canton", x: "vacancies", text: d => fmtPct(d.vacancies / totalVac),
+                       dx: 4, textAnchor: "start", fill: "currentColor"}),
+      Plot.ruleX([0]),
+      Plot.tip(data, Plot.pointerY({y: "canton", x: "vacancies",
+        title: d => `${d.canton}\n${fmtInt(d.vacancies)} vacancies`}))
     ]
   })
 }
 ```
 
 ```{ojs}
-//| title: Distribution of order values (histogram)
+//| title: Top 15 occupations (ROME codes)
 {
-  const data = selProduct === "All products" ? ordersF
-             : ordersF.filter(d => d.product === selProduct)
+  const data = d3.rollups(occupation.filter(keep), v => d3.sum(v, d => d.vacancies), d => d.occupation_label)
+                 .map(([occupation, vacancies]) => ({occupation, vacancies}))
+                 .sort((a, b) => b.vacancies - a.vacancies).slice(0, 15)
   return Plot.plot({
-    marginLeft: 50,
-    x: {label: "Order value ($)", type: selProduct === "All products" ? "log" : "linear"},
-    y: {label: "Orders", grid: true},
+    marginLeft: 280, marginRight: 50, height: 22 * data.length + 40,
+    x: {label: "Vacancies", grid: true, tickFormat: "s"},
+    y: {label: null},
     marks: [
-      Plot.rectY(data, Plot.binX({y: "count"},
-        {x: "order_value", fill: single, inset: 1, ry2: 4,
-         thresholds: selProduct === "All products"
-           ? d3.range(1, 4.31, 0.1).map(e => 10 ** e) : 30,
-         tip: true})),
-      Plot.ruleY([0])
+      Plot.barX(data, {y: "occupation", x: "vacancies", fill: single, sort: {y: "-x"},
+                       rx2: 4, insetTop: 1, insetBottom: 1}),
+      Plot.text(data, {y: "occupation", x: "vacancies", text: d => d3.format(".3s")(d.vacancies),
+                       dx: 4, textAnchor: "start", fill: "currentColor"}),
+      Plot.ruleX([0]),
+      Plot.tip(data, Plot.pointerY({y: "occupation", x: "vacancies",
+        title: d => `${d.occupation}\n${fmtInt(d.vacancies)} vacancies`}))
+    ]
+  })
+}
+```
+
+# Skills
+
+## Row {height=55%}
+
+```{ojs}
+//| title: Most requested skills (share of vacancies)
+{
+  const data = d3.rollups(skillsF, v => d3.sum(v, d => d.vacancies), d => d.skill)
+                 .map(([skill, vacancies]) => ({skill, vacancies, share: vacancies / totalVac}))
+                 .sort((a, b) => b.vacancies - a.vacancies).slice(0, 20)
+  return Plot.plot({
+    marginLeft: 220, marginRight: 50, height: 22 * data.length + 40,
+    x: {label: "Share of vacancies", grid: true, tickFormat: "%"},
+    y: {label: null},
+    marks: [
+      Plot.barX(data, {y: "skill", x: "share", fill: single, sort: {y: "-x"},
+                       rx2: 4, insetTop: 1, insetBottom: 1}),
+      Plot.text(data, {y: "skill", x: "share", text: d => fmtPct(d.share),
+                       dx: 4, textAnchor: "start", fill: "currentColor"}),
+      Plot.ruleX([0]),
+      Plot.tip(data, Plot.pointerY({y: "skill", x: "share",
+        title: d => `${d.skill}\n${fmtInt(d.vacancies)} vacancies (${d3.format(".1%")(d.share)})`}))
+    ]
+  })
+}
+```
+
+```{ojs}
+//| title: Skill demand over time (share of vacancies per year)
+{
+  const chosen = chosenSkills.slice(0, 4)
+  const vacByYear = d3.rollup(monthly.filter(keep), v => d3.sum(v, d => d.vacancies), d => d.year)
+  const data = d3.flatRollup(skillsF.filter(d => chosen.includes(d.skill)),
+                 v => d3.sum(v, d => d.vacancies), d => d.skill, d => d.year)
+                 .map(([skill, year, n]) => ({skill, year, share: n / vacByYear.get(year)}))
+                 .sort((a, b) => a.year - b.year)
+  const chart = Plot.plot({
+    marginRight: 150, height: 290,
+    color: {domain: chosen, range: palette, legend: true},
+    x: {label: null, tickFormat: "d", ticks: years.filter(y => y >= y0 && y <= y1)},
+    y: {label: "Share of vacancies", grid: true, tickFormat: "%", zero: true},
+    marks: [
+      Plot.line(data, {x: "year", y: "share", stroke: "skill", strokeWidth: 2}),
+      Plot.dot(data, {x: "year", y: "share", fill: "skill", r: 4, stroke: "white", strokeWidth: 2}),
+      Plot.text(data, Plot.selectLast({x: "year", y: "share", z: "skill", text: "skill",
+                  dx: 8, textAnchor: "start", fill: "currentColor"})),
+      Plot.tip(data, Plot.pointer({x: "year", y: "share",
+        title: d => `${d.skill} · ${d.year}\n${d3.format(".1%")(d.share)} of vacancies`}))
+    ]
+  })
+  return html`${chart}<div style="font-size:.8rem;opacity:.7">
+    Pick skills in the sidebar (top 150 skills available). Luxembourgish is never detected by ADEM's classifier.</div>`
+}
+```
+
+## Row {height=45%}
+
+```{ojs}
+//| title: Number of skills detected per vacancy
+{
+  const data = d3.rollups(nskillsF, v => d3.sum(v, d => d.vacancies), d => d.n_skills)
+                 .map(([n, vacancies]) => ({n, vacancies}))
+  return Plot.plot({
+    marginLeft: 50, height: 280,
+    x: {label: "Skills detected in the ad (40 = 40 or more)", ticks: d3.range(0, 41, 5)},
+    y: {label: "Vacancies", grid: true, tickFormat: "s"},
+    marks: [
+      Plot.rectY(data, {x: "n", interval: 1, y: "vacancies", fill: single, ry2: 4, inset: 1}),
+      Plot.ruleY([0]),
+      Plot.tip(data, Plot.pointerX({x: "n", y: "vacancies",
+        title: d => `${d.n}${d.n === 40 ? "+" : ""} skills\n${fmtInt(d.vacancies)} vacancies`}))
     ]
   })
 }

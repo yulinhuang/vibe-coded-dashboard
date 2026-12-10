@@ -5,8 +5,9 @@ dashboard_files/
 *_cache/
 _freeze/
 
-# Generated data (reproducible: Rscript R/generate_data.R)
-data/
+# Raw downloads (~670 MB). The aggregates in data/*.csv are committed,
+# refreshed by hand with: Rscript R/fetch_data.R
+data/raw/
 
 # R session files
 .Rhistory

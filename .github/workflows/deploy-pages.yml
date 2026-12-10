@@ -1,6 +1,8 @@
 name: Deploy dashboard to GitHub Pages
 
 # Runs only for pushes to main (and manual runs, which are also limited to main below).
+# The data is committed (data/*.csv) and refreshed by hand with
+# Rscript R/fetch_data.R: this workflow never downloads it.
 on:
   push:
     branches: [main]
@@ -32,17 +34,12 @@ jobs:
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
-            any::dplyr
-            any::tidyr
             any::readr
             any::knitr
             any::rmarkdown
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
-
-      - name: Generate data
-        run: Rscript R/generate_data.R
 
       - name: Render dashboard
         run: quarto render dashboard.qmd
