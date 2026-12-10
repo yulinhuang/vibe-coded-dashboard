@@ -52,6 +52,7 @@ orders <- daily |>
   ) |>
   select(date, region, product, quantity, order_value)
 
+dir.create("data", showWarnings = FALSE)
 write_csv(daily,  "data/daily_sales.csv")
 write_csv(orders, "data/orders.csv")
 
